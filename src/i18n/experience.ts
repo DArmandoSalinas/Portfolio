@@ -7,10 +7,10 @@ const es: Role[] = [
     title: "Desarrollador de IA / Ingeniero de Machine Learning e IA",
     org: "SAP",
     period: "ene 2026 — Actualidad",
-    location: "SAP Labs Latin America, Monterrey",
+    location: "Monterrey, México",
     current: true,
     summary:
-      "Construyo y opero plataformas de análisis de causa raíz de incidentes impulsadas por IA sobre SAP BTP en SAP Labs Latin America, Monterrey. Extraigo datos de incidente de varias fuentes empresariales, los preproceso y los razono con LLMs y agentes de IA para que Problem Managers y equipos internos de SAP reciban salidas de causa raíz claras y accionables.",
+      "Construyo y opero plataformas de análisis de causa raíz de incidentes impulsadas por IA sobre SAP BTP en SAP. Extraigo datos de incidente de varias fuentes empresariales, los preproceso y los razono con LLMs y agentes de IA para que Problem Managers y equipos internos de SAP reciban salidas de causa raíz claras y accionables.",
     points: [
       "Recolecto y extraigo datos de incidente de varias fuentes empresariales, y corro pipelines de preprocesamiento con herramientas de IA, LLMs y agentes de IA sobre SAP Business AI, AI Core, AI Launchpad y Generative AI Hub.",
       "Las plataformas entregan análisis de causa raíz para Problem Managers y equipos internos de ingeniería y operaciones de SAP, reduciendo de forma significativa los tiempos de investigación y análisis de incidentes.",

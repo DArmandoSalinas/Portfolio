@@ -19,7 +19,7 @@ const summaryEs =
 const rolesEs: CvRole[] = [
   {
     title: "Desarrollador de IA / Ingeniero de Machine Learning e IA",
-    org: "SAP Labs Latin America",
+    org: "SAP",
     period: "ene 2026 — Actualidad",
     location: "Monterrey, México",
     bullets: [
@@ -154,7 +154,7 @@ const educationEs = [
 
 const awardsEs = [
   "SAP Certified Associate — SAP Generative AI Developer (2026)",
-  "SAP Innoweeks 2026 — 1.er lugar general, Best Pitch, Best Popular Support (primer equipo mexicano en ganar)",
+  "SAP Innoweeks 2026 — 1.er lugar como AI Developer del equipo ganador de SAP Labs Latin America (Monterrey); Best Pitch, Best Popular Support (primer equipo mexicano en ganar)",
   "1.er lugar — Tec Expo Ingenierías, Tecnológico de Monterrey (2025)",
   "Rockwell Automation Integration Recognition — Tec de Monterrey (2025)",
 ];

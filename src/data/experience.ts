@@ -17,10 +17,10 @@ export const experience: Role[] = [
     title: "AI Developer / Machine Learning & AI Engineer",
     org: "SAP",
     period: "Jan 2026 — Present",
-    location: "SAP Labs Latin America, Monterrey",
+    location: "Monterrey, Mexico",
     current: true,
     summary:
-      "I build and operate AI-powered incident Root Cause Analysis platforms on SAP BTP at SAP Labs Latin America, Monterrey. Incident data from multiple enterprise sources is extracted, preprocessed, and reasoned over with LLMs and AI agents so Problem Managers and internal SAP teams get clear, actionable root-cause outputs.",
+      "I build and operate AI-powered incident Root Cause Analysis platforms on SAP BTP at SAP. Incident data from multiple enterprise sources is extracted, preprocessed, and reasoned over with LLMs and AI agents so Problem Managers and internal SAP teams get clear, actionable root-cause outputs.",
     points: [
       "I collect and extract incident data from multiple enterprise sources, then run preprocessing pipelines with AI tools, LLMs, and AI agents on SAP Business AI, AI Core, AI Launchpad, and Generative AI Hub.",
       "The platforms deliver root-cause analysis for Problem Managers and internal SAP engineering and operations teams, significantly reducing incident investigation and analysis turnaround times.",

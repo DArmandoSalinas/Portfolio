@@ -24,7 +24,7 @@ export type CvRole = {
 export const cvRoles: CvRole[] = [
   {
     title: "AI Developer / Machine Learning & AI Engineer",
-    org: "SAP Labs Latin America",
+    org: "SAP",
     period: "Jan 2026 — Present",
     location: "Monterrey, Mexico",
     bullets: [
@@ -246,7 +246,7 @@ export const cvEducation = [
 
 export const cvAwards = [
   "SAP Certified Associate — SAP Generative AI Developer (2026)",
-  "SAP Innoweeks 2026 — 1st place overall, Best Pitch, Best Popular Support (first Mexican team to win)",
+  "SAP Innoweeks 2026 — 1st Place as AI Developer on the SAP Labs Latin America (Monterrey) team; Best Pitch, Best Popular Support (first Mexican team to win)",
 
   "1st place — Tec Expo Ingenierías, Tecnológico de Monterrey (2025)",
   "Rockwell Automation Integration Recognition — Tec de Monterrey (2025)",
