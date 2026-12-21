@@ -4,24 +4,24 @@ import type { Locale } from "./config";
 const es: Role[] = [
   {
     num: "01",
-    title: "Desarrollador de IA / Ingeniero de Machine Learning e IA",
+    title: "Machine Learning & Artificial Intelligence Engineer",
     org: "SAP",
     period: "ene 2026 — Actualidad",
     location: "Monterrey, México",
     current: true,
     summary:
-      "Construyo y opero plataformas de análisis de causa raíz de incidentes impulsadas por IA sobre SAP BTP en SAP. Extraigo datos de incidente de varias fuentes empresariales, los preproceso y los razono con LLMs y agentes de IA para que Problem Managers y equipos internos de SAP reciban salidas de causa raíz claras y accionables.",
+      "Construyo y opero plataformas de análisis de causa raíz de incidentes con IA sobre SAP BTP, en SAP. Extraigo datos de incidentes de varias fuentes empresariales, los preproceso y los razono con LLMs y agentes de IA para que los Problem Managers y los equipos internos de SAP reciban una causa raíz clara y accionable.",
     points: [
-      "Recolecto y extraigo datos de incidente de varias fuentes empresariales, y corro pipelines de preprocesamiento con herramientas de IA, LLMs y agentes de IA sobre SAP Business AI, AI Core, AI Launchpad y Generative AI Hub.",
-      "Las plataformas entregan análisis de causa raíz para Problem Managers y equipos internos de ingeniería y operaciones de SAP, reduciendo de forma significativa los tiempos de investigación y análisis de incidentes.",
-      "Distinción de apoyo: en SAP Innoweeks 2026 nuestro equipo de 14 obtuvo 1.er lugar general, Best Pitch y Best Popular Support — el primer equipo mexicano en ganar. En ReflexIA construí el microservicio de Gen AI (speech-to-text, TTS y voz a voz), un servidor de herramientas MCP, GraphRAG sobre SAP HANA Cloud y la UI SAPUI5 TypeScript estilo Joule.",
+      "Extraigo datos de incidentes de varias fuentes empresariales y los preproceso con herramientas de IA, LLMs y agentes de IA sobre SAP Business AI, AI Core, AI Launchpad y Generative AI Hub.",
+      "Las plataformas entregan la causa raíz a Problem Managers y a equipos internos de ingeniería y operaciones de SAP, y reducen el tiempo de investigación y análisis.",
+      "Además, en SAP Innoweeks 2026 nuestro equipo de 14 obtuvo el 1.er lugar general, Best Pitch y Best Popular Support: el primer equipo mexicano en ganar. En ReflexIA construí el microservicio de Gen AI (speech-to-text, TTS y voz a voz), un servidor de herramientas MCP, GraphRAG sobre SAP HANA Cloud y la UI en SAPUI5 TypeScript, estilo Joule.",
       "Tecmilenio validó el reemplazo de un stack de aprobaciones de presupuesto de 14 años en 5+ plataformas: $3.9M ahorrados al año, 3,750 horas devueltas a educadores, suficientes para financiar 518 becas estudiantiles al año.",
     ],
     tags: ["Análisis de causa raíz", "SAP BTP", "LLMs", "Agentes de IA", "Generative AI Hub"],
   },
   {
     num: "02",
-    title: "Founder y desarrollador",
+    title: "Fundador y desarrollador",
     org: "ARMATUS",
     orgUrl: "https://www.armatus.app/",
     period: "may 2026 — Actualidad",

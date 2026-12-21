@@ -11,7 +11,7 @@ export const certificationsEs: CertGroup[] = [
         issuer: "SAP Labs Latin America (Monterrey)",
         year: "ago 2026",
         takeaway:
-          "1.er lugar en SAP Innoweeks 2026 como AI Developer del equipo ganador de SAP Labs Latin America (Monterrey). 12.ª edición — primer equipo mexicano en ganar, contra cinco equipos de Brasil en un sprint de cinco semanas. El equipo también se llevó Best Pitch y Best Popular Support. El trabajo ganador fue ReflexIA, un flujo de IA nativo de SAP BTP para Tecmilenio — construí parte del núcleo de IA (microservicio Gen AI, herramientas MCP, GraphRAG en HANA Cloud y la UI SAPUI5 estilo Joule).",
+          "1.er lugar en SAP Innoweeks 2026 con el equipo de SAP Labs Latin America (Monterrey). 12.ª edición: primer equipo mexicano en ganar, contra cinco equipos de Brasil en un sprint de cinco semanas. El equipo también obtuvo Best Pitch y Best Popular Support. El trabajo ganador fue ReflexIA, un flujo de IA nativo de SAP BTP para Tecmilenio. Construí parte del núcleo de IA: el microservicio Gen AI, las herramientas MCP, GraphRAG en HANA Cloud y la UI en SAPUI5, estilo Joule.",
         image: "/certs/innoweeks-awards.jpg",
         featured: true,
       },

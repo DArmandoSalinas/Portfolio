@@ -11,7 +11,7 @@
  */
 
 export const cvSummary =
-  "AI & Machine Learning Engineer building incident root cause analysis platforms on SAP BTP — multi-source data extraction, preprocessing, LLMs, and AI agents for Problem Managers and internal SAP teams. MSc Artificial Intelligence (Distinction, University of Essex); Mechatronics Engineering, Tecnológico de Monterrey. SAP Innoweeks 2026 1st place overall. Founder of ARMATUS, a production iOS AI training coach.";
+  "Machine Learning & Artificial Intelligence Engineer building incident root cause analysis platforms on SAP BTP — multi-source data extraction, preprocessing, LLMs, and AI agents that give Problem Managers and internal SAP teams clear outputs and shorter analysis times. MSc Artificial Intelligence (Distinction, University of Essex); B.Sc. Mechatronics Engineering, Tecnológico de Monterrey. 1st place, SAP Innoweeks 2026. Founder of ARMATUS, a production iOS AI training coach.";
 
 export type CvRole = {
   title: string;
@@ -23,12 +23,12 @@ export type CvRole = {
 
 export const cvRoles: CvRole[] = [
   {
-    title: "AI Developer / Machine Learning & AI Engineer",
+    title: "Machine Learning & Artificial Intelligence Engineer",
     org: "SAP",
     period: "Jan 2026 — Present",
     location: "Monterrey, Mexico",
     bullets: [
-      "Build and operate AI-powered incident Root Cause Analysis platforms on SAP BTP: extract incident data from multiple enterprise sources, run preprocessing pipelines with AI tools, LLMs, and AI agents on SAP Business AI, AI Core, AI Launchpad, and Generative AI Hub, and deliver actionable root-cause outputs for Problem Managers and internal SAP teams — significantly reducing investigation and analysis turnaround times.",
+      "Build and operate AI-powered incident Root Cause Analysis platforms on SAP BTP: extract incident data from multiple enterprise sources, preprocess it with AI tools, LLMs, and AI agents on SAP Business AI, AI Core, AI Launchpad, and Generative AI Hub, and deliver clear root-cause outputs for Problem Managers and internal SAP teams, reducing analysis time.",
       "SAP Innoweeks 2026 supporting highlight: 1st place overall, Best Pitch, Best Popular Support; first Mexican winning team. Built the ReflexIA Gen AI microservice — STT, TTS and voice-to-voice (ElevenLabs), an MCP tool server, GraphRAG on SAP HANA Cloud, and a Joule-style SAPUI5 TypeScript UI.",
       "Tecmilenio validated the impact of replacing a 14-year-old 5+ platform budget-approval stack: $3.9M annual savings, 3,750 educator hours returned, equivalent to 518 student scholarships a year.",
     ],
@@ -223,15 +223,15 @@ export const cvEducation = [
   {
     degree: "MSc Artificial Intelligence — Distinction",
     school: "University of Essex, United Kingdom",
-    period: "2024 — 2025",
+    period: "09/2024 – 12/2025",
     notes: [
       "Thesis: Analysis of Heart Rate Variability using PPG signals to detect and predict emotions through Machine Learning. Modules: Machine Learning; Intelligent Systems and Robotics; Data Science and Decision Making; Neural Networks; Natural Language Engineering.",
     ],
   },
   {
-    degree: "B.S. Mechatronics Engineering",
+    degree: "B.Sc. Mechatronics Engineering",
     school: "Tecnológico de Monterrey, Mexico",
-    period: "2021 — 2025",
+    period: "07/2021 – 12/2025",
     notes: ["Coursework: control systems, industrial automation, robot design, manufacturing."],
   },
   {
@@ -246,7 +246,7 @@ export const cvEducation = [
 
 export const cvAwards = [
   "SAP Certified Associate — SAP Generative AI Developer (2026)",
-  "SAP Innoweeks 2026 — 1st Place as AI Developer on the SAP Labs Latin America (Monterrey) team; Best Pitch, Best Popular Support (first Mexican team to win)",
+  "SAP Innoweeks 2026 — 1st Place, SAP Labs Latin America (Monterrey) team; Best Pitch, Best Popular Support (first Mexican team to win)",
 
   "1st place — Tec Expo Ingenierías, Tecnológico de Monterrey (2025)",
   "Rockwell Automation Integration Recognition — Tec de Monterrey (2025)",

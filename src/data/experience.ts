@@ -14,7 +14,7 @@ export type Role = {
 export const experience: Role[] = [
   {
     num: "01",
-    title: "AI Developer / Machine Learning & AI Engineer",
+    title: "Machine Learning & Artificial Intelligence Engineer",
     org: "SAP",
     period: "Jan 2026 — Present",
     location: "Monterrey, Mexico",
@@ -22,8 +22,8 @@ export const experience: Role[] = [
     summary:
       "I build and operate AI-powered incident Root Cause Analysis platforms on SAP BTP at SAP. Incident data from multiple enterprise sources is extracted, preprocessed, and reasoned over with LLMs and AI agents so Problem Managers and internal SAP teams get clear, actionable root-cause outputs.",
     points: [
-      "I collect and extract incident data from multiple enterprise sources, then run preprocessing pipelines with AI tools, LLMs, and AI agents on SAP Business AI, AI Core, AI Launchpad, and Generative AI Hub.",
-      "The platforms deliver root-cause analysis for Problem Managers and internal SAP engineering and operations teams, significantly reducing incident investigation and analysis turnaround times.",
+      "I extract incident data from multiple enterprise sources and preprocess it with AI tools, LLMs, and AI agents on SAP Business AI, AI Core, AI Launchpad, and Generative AI Hub.",
+      "The platforms give Problem Managers and internal SAP teams clear root-cause outputs and cut investigation and analysis time.",
       "Supporting highlight: at SAP Innoweeks 2026 our 14-person team took 1st place overall, Best Pitch, and Best Popular Support — the first Mexican team to win. On ReflexIA I built the Gen AI microservice (speech-to-text, TTS, and voice-to-voice), an MCP tool server, GraphRAG on SAP HANA Cloud, and the Joule-style SAPUI5 TypeScript UI.",
       "Tecmilenio validated replacing a 14-year-old, 5+ platform budget-approval stack: $3.9M saved annually, 3,750 hours returned to educators, enough to fund 518 student scholarships a year.",
     ],

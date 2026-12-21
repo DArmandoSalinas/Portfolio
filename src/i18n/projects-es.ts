@@ -12,22 +12,22 @@ export type ProjectOverlay = Partial<
 export const projectsEs: Record<string, ProjectOverlay> = {
   innoweeks: {
     brief:
-      "Sprint de cinco semanas en SAP Labs Latin America (Monterrey) contra cinco equipos de Brasil. Un flujo de IA nativo de BTP para Tecmilenio. Fui dueño de parte del núcleo de IA: el microservicio Gen AI, un servidor de herramientas MCP, GraphRAG en HANA Cloud y una UI de voz y chat estilo Joule en SAPUI5.",
+      "Sprint de cinco semanas de Innoweeks en Monterrey, contra cinco equipos de Brasil. Un flujo de IA nativo de BTP para Tecmilenio. Fui responsable de parte del núcleo de IA: el microservicio Gen AI, un servidor de herramientas MCP, GraphRAG en HANA Cloud y una interfaz de voz y chat estilo Joule en SAPUI5.",
     hook: "1.er lugar general. Primer equipo mexicano en ganar Innoweeks.",
     problem:
       "Las aprobaciones de presupuesto de Tecmilenio vivían en un stack de 14 años, en 5+ plataformas desconectadas. Las solicitudes marcadas tardaban más de cinco días hábiles. La universidad cifró el arrastre en $3.9M al año, sostenido por la gente obligada a usarlo todos los días.",
-    body: "SAP Innoweeks 2026, 12.ª edición — un sprint de cinco semanas en SAP Labs Latin America (Monterrey) contra cinco equipos de Brasil. Catorce personas construyeron ReflexIA, un flujo de IA nativo de SAP BTP que reemplazó esa cadena de aprobación por un solo camino inteligente. Fui responsable de parte del núcleo de IA: el microservicio Gen AI desde cero (speech-to-text, TTS y voz a voz con ElevenLabs), un servidor Model Context Protocol que expone esas herramientas como acciones invocables por el agente, y GraphRAG sobre SAP HANA Cloud para que el modelo consultara políticas organizacionales y cadenas de aprobación en contexto. También construí la UI de voz y chat en SAPUI5 TypeScript, estilo Joule. Tecmilenio validó el impacto: $3.9M ahorrados al año, 3,750 horas devueltas a educadores, suficientes para financiar 518 becas estudiantiles al año. 1.er lugar general, Best Pitch, Best Popular Support — la primera vez que un equipo mexicano gana.",
+    body: "SAP Innoweeks 2026, 12.ª edición — un sprint de cinco semanas en Monterrey contra cinco equipos de Brasil. Catorce personas construyeron ReflexIA, un flujo de IA nativo de SAP BTP que reemplazó esa cadena de aprobación por un solo camino inteligente. Fui responsable de parte del núcleo de IA: el microservicio Gen AI desde cero (speech-to-text, TTS y voz a voz con ElevenLabs), un servidor Model Context Protocol que expone esas herramientas como acciones invocables por el agente, y GraphRAG sobre SAP HANA Cloud para que el modelo consultara políticas organizacionales y cadenas de aprobación en contexto. También construí la UI de voz y chat en SAPUI5 TypeScript, estilo Joule. Tecmilenio validó el impacto: $3.9M ahorrados al año, 3,750 horas devueltas a educadores, suficientes para financiar 518 becas estudiantiles al año. 1.er lugar general, Best Pitch, Best Popular Support — la primera vez que un equipo mexicano gana.",
     metrics: [
       { label: "general · Innoweeks 2026" },
       { label: "equipo mexicano en ganar" },
       { label: "validado / año" },
       { label: "becas / año" },
     ],
-    note: "Equipo de 14 en SAP Labs Latin America (Monterrey). También Best Pitch y Best Popular Support. Cifras de impacto validadas por Tecmilenio.",
+    note: "Equipo de 14. También Best Pitch y Best Popular Support. Cifras de impacto validadas por Tecmilenio.",
     galleryShots: [
       {
         label: "El equipo",
-        alt: "El equipo de catorce personas de SAP Labs Latin America (Monterrey) con los trofeos de Innoweeks 2026, frente al backdrop de la 12.ª edición",
+        alt: "El equipo de catorce personas de Innoweeks 2026 con los trofeos, frente al fondo de la 12.ª edición",
       },
       {
         label: "Construyendo",
@@ -35,7 +35,7 @@ export const projectsEs: Record<string, ProjectOverlay> = {
       },
       {
         label: "El triunfo",
-        alt: "El equipo celebrando el triunfo de Innoweeks 2026 en SAP Labs Latin America (Monterrey)",
+        alt: "El equipo celebrando el triunfo de Innoweeks 2026 en Monterrey",
       },
       {
         label: "Después",
@@ -88,7 +88,7 @@ export const projectsEs: Record<string, ProjectOverlay> = {
     hook: "La receta de un cardiólogo, convertida en un plan de cuidado que una familia sí puede seguir.",
     problem:
       "Después de un evento cardíaco, el hospital da de alta a una familia con una receta en papel, un baumanómetro y una lista de signos de alarma que no van a recordar a las 2 a.m. Las apps de salud o presionan con un horario rígido o, en silencio, empiezan a diagnosticar.",
-    body: "COAZON convierte la receta del médico en un plan vivo del hogar: recordatorios flexibles de medicación que toleran un día real, un diario guiado de presión y signos vitales con tendencias marcadas por zona clínica, un motor determinista de banderas rojas ligado a una pantalla de emergencia, y un PDF listo para la siguiente cita. La capa de IA está acotada a propósito: lee recetas, acepta registro en lenguaje natural y escribe resúmenes descriptivos, pero nunca diagnostica, receta ni cambia una dosis, y cada respuesta de salud se remite al médico tratante. Sin API key se degrada a modo fully manual y la app sigue funcionando. Español primero y bilingüe desde el día uno, porque esa es la casa para la que se construyó. FastAPI y PostgreSQL en el servidor; React Native (Expo) en el cliente.",
+    body: "COAZON convierte la receta del médico en un plan vivo del hogar: recordatorios flexibles de medicación que toleran un día real, un diario guiado de presión y signos vitales con tendencias marcadas por zona clínica, un motor determinista de banderas rojas ligado a una pantalla de emergencia, y un PDF listo para la siguiente cita. La capa de IA está acotada a propósito: lee recetas, acepta registro en lenguaje natural y escribe resúmenes descriptivos, pero nunca diagnostica, receta ni cambia una dosis, y cada respuesta de salud se remite al médico tratante. Sin API key pasa a modo completamente manual y la app sigue funcionando. Español primero y bilingüe desde el día uno, porque esa es la casa para la que se construyó. FastAPI y PostgreSQL en el servidor; React Native (Expo) en el cliente.",
     metrics: [
       { label: "hitos, 6 completos" },
       { label: "diagnósticos de IA, por diseño" },
@@ -211,7 +211,7 @@ export const projectsEs: Record<string, ProjectOverlay> = {
       { label: "RMSE ± 0.032" },
       { label: "participantes" },
     ],
-    note: "Tesis de MSc in Artificial Intelligence, University of Essex — Random Forest, validado LOPO. Awarded Distinction.",
+    note: "Tesis de MSc in Artificial Intelligence, University of Essex — Random Forest, validado LOPO. Calificación: Distinction.",
     docs: [
       {
         label: "Tesis",
@@ -239,7 +239,7 @@ export const projectsEs: Record<string, ProjectOverlay> = {
     hook: "Clustering que convierte una lista de contactos en una estrategia de engagement.",
     problem:
       "Una lista plana de contactos no es una estrategia. Interius / APREU necesitaba cohortes a las que sí pudieran hablar — por engagement, por geografía cruzada con engagement y por canal — sin esperar a un equipo de datos en cada pull.",
-    body: "Prueba de concepto para Interius / APREU: segmentos no supervisados por engagement, geografía × engagement y actividad de canal, empaquetados como app Streamlit, contenedorizados y desplegados en Google Cloud Run para que los stakeholders los abrieran ellos mismos. La misma forma «del notebook a Cloud Run» que el dashboard de RUL posterior.",
+    body: "Prueba de concepto para Interius / APREU: segmentos no supervisados por engagement, geografía × engagement y actividad de canal, empaquetados como app Streamlit, contenedorizados y desplegados en Google Cloud Run para que los equipos los abrieran ellos mismos. La misma forma «del notebook a Cloud Run» que el dashboard de RUL posterior.",
   },
   housing: {
     hook: "Del notebook al endpoint, sin el hueco en medio.",

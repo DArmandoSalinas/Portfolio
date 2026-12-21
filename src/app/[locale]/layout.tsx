@@ -51,6 +51,7 @@ export async function generateMetadata({
     },
     description: t.metadataDescription,
     keywords: [
+      "Machine Learning & Artificial Intelligence Engineer",
       "AI Engineer",
       "Machine Learning Engineer",
       "Generative AI",
@@ -64,7 +65,6 @@ export async function generateMetadata({
       "HRV",
       "Monterrey",
       "Diego Armando Salinas Lugo",
-      "Ingeniero de IA",
     ],
     alternates: {
       canonical: path,
