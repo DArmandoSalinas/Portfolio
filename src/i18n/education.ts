@@ -5,11 +5,11 @@ const es: Education[] = [
   {
     degree: "MSc Artificial Intelligence",
     school: "University of Essex",
-    period: "2024 — 2025",
+    period: "09/2024 – 12/2025",
     location: "Colchester, Reino Unido",
     distinction: "Distinction",
     detail:
-      "Tesis: un enfoque de machine learning para reconocimiento de emoción a partir de la variabilidad de la frecuencia cardíaca, construido de punta a punta desde PPG crudo hasta ingeniería de features y validación leave-one-participant-out. Las materias cubrieron machine learning, redes neuronales, ingeniería de lenguaje natural, sistemas inteligentes y robótica, y ciencia de datos para la toma de decisiones. Awarded Distinction.",
+      "Tesis: un enfoque de machine learning para reconocimiento de emoción a partir de la variabilidad de la frecuencia cardíaca, construido de punta a punta desde PPG crudo hasta ingeniería de features y validación leave-one-participant-out. Las materias cubrieron machine learning, redes neuronales, ingeniería de lenguaje natural, sistemas inteligentes y robótica, y ciencia de datos para la toma de decisiones. Calificación: Distinction.",
     coursework: [
       "Machine Learning",
       "Intelligent Systems and Robotics",
@@ -23,7 +23,7 @@ const es: Education[] = [
   {
     degree: "Ingeniería en Mecatrónica",
     school: "Tecnológico de Monterrey",
-    period: "2021 — 2025",
+    period: "07/2021 – 12/2025",
     location: "Monterrey, MX",
     detail:
       "La mitad de hardware de la base: sistemas de control, automatización industrial, diseño de robots, materiales y manufactura, y la física detrás de una lectura de sensor. Por eso el trabajo de ML posterior parte de la señal — vibración, temperatura, PPG — y no de un CSV ya limpio.",

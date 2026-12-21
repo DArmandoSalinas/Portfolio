@@ -20,7 +20,7 @@ export const education: Education[] = [
   {
     degree: "MSc Artificial Intelligence",
     school: "University of Essex",
-    period: "2024 — 2025",
+    period: "09/2024 – 12/2025",
     location: "Colchester, UK",
     distinction: "Distinction",
     detail:
@@ -36,9 +36,9 @@ export const education: Education[] = [
     certificateAlt: "MSc Artificial Intelligence degree certificate, University of Essex",
   },
   {
-    degree: "B.S. Mechatronics Engineering",
+    degree: "B.Sc. Mechatronics Engineering",
     school: "Tecnológico de Monterrey",
-    period: "2021 — 2025",
+    period: "07/2021 – 12/2025",
     location: "Monterrey, MX",
     detail:
       "The hardware half of the foundation: control systems, industrial automation, robot design, materials and manufacturing, and the physics under a sensor reading. This is why later ML work starts from the signal — vibration, temperature, PPG — rather than from a cleaned CSV.",

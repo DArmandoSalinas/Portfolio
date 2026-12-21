@@ -66,12 +66,12 @@ export const projects: Project[] = [
   {
     id: "innoweeks",
     brief:
-      "Five-week sprint at SAP Labs Latin America Monterrey against five Brazilian teams. A BTP-native AI workflow for Tecmilenio. I owned part of the AI core: the Gen AI microservice, an MCP tool server, GraphRAG on HANA Cloud, and a Joule-style voice and chat UI in SAPUI5.",
+      "Five-week Innoweeks sprint in Monterrey against five Brazilian teams. A BTP-native AI workflow for Tecmilenio. I owned part of the AI core: the Gen AI microservice, an MCP tool server, GraphRAG on HANA Cloud, and a Joule-style voice and chat UI in SAPUI5.",
     title: "ReflexIA — SAP Innoweeks",
     hook: "1st place overall. First Mexican team to win Innoweeks.",
     problem:
       "Tecmilenio's budget approvals lived in a 14-year-old stack across 5+ disconnected platforms. Flagged requests took more than five business days. The university put the drag at $3.9M a year, held together by the people forced to use it every day.",
-    body: "SAP Innoweeks 2026, 12th edition — a five-week sprint at SAP Labs Latin America Monterrey against five teams from Brazil. Fourteen people built ReflexIA, an SAP BTP-native AI workflow that replaced that approval chain with one intelligent path. I was responsible for part of the AI core: the Gen AI microservice from scratch (speech-to-text, TTS, and voice-to-voice via ElevenLabs), a Model Context Protocol server exposing those tools as agent-callable actions, and GraphRAG on SAP HANA Cloud so the model could query organizational policies and approval chains in context. I also built the voice and chat UI in SAPUI5 TypeScript, Joule-style. Tecmilenio validated the impact: $3.9M saved annually, 3,750 hours returned to educators, enough to fund 518 student scholarships a year. 1st place overall, Best Pitch, Best Popular Support — the first time a Mexican team has won.",
+    body: "SAP Innoweeks 2026, 12th edition — a five-week sprint in Monterrey against five teams from Brazil. Fourteen people built ReflexIA, an SAP BTP-native AI workflow that replaced that approval chain with one intelligent path. I was responsible for part of the AI core: the Gen AI microservice from scratch (speech-to-text, TTS, and voice-to-voice via ElevenLabs), a Model Context Protocol server exposing those tools as agent-callable actions, and GraphRAG on SAP HANA Cloud so the model could query organizational policies and approval chains in context. I also built the voice and chat UI in SAPUI5 TypeScript, Joule-style. Tecmilenio validated the impact: $3.9M saved annually, 3,750 hours returned to educators, enough to fund 518 student scholarships a year. 1st place overall, Best Pitch, Best Popular Support — the first time a Mexican team has won.",
     categories: ["Production", "NLP / LLMs"],
     metrics: [
       { value: "1st", label: "overall · Innoweeks 2026" },
@@ -89,13 +89,13 @@ export const projects: Project[] = [
       "FastAPI",
       "TypeScript",
     ],
-    note: "Team of 14 at SAP Labs Latin America Monterrey. Also Best Pitch and Best Popular Support. Impact figures validated by Tecmilenio.",
+    note: "Team of 14. Also Best Pitch and Best Popular Support. Impact figures validated by Tecmilenio.",
     gallery: {
       kind: "board",
       shots: [
         {
           src: "/work/innoweeks/team.jpg",
-          alt: "The fourteen-person SAP Labs Latin America Monterrey team with Innoweeks 2026 trophies, in front of the SAP Innoweeks 12th Edition backdrop",
+          alt: "The fourteen-person Innoweeks 2026 team with the trophies, in front of the SAP Innoweeks 12th Edition backdrop",
           label: "The team",
           frame: "wide",
         },
@@ -107,7 +107,7 @@ export const projects: Project[] = [
         },
         {
           src: "/work/innoweeks/cheer.jpg",
-          alt: "The team celebrating the Innoweeks 2026 win at SAP Labs Latin America",
+          alt: "The team celebrating the Innoweeks 2026 win in Monterrey",
           label: "The win",
           frame: "wide",
         },

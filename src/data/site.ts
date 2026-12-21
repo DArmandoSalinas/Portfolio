@@ -2,7 +2,7 @@ export const site = {
   name: "Diego Armando Salinas Lugo",
   shortName: "Diego Salinas",
   displayName: "Diego Armando Salinas",
-  role: "AI & Machine Learning Engineer",
+  role: "Machine Learning & Artificial Intelligence Engineer",
   nameLines: ["Diego Armando", "Salinas"],
   /**
    * Two beats: what ships, then the path that made it possible.

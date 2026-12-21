@@ -132,7 +132,7 @@ export const ui: Record<Locale, Ui> = {
     print: "Print",
     resumeBanner: "ATS-formatted: single column, standard headings, no tables or graphics.",
     resumeTitle: "Resume",
-    resumeDescription: "Curriculum vitae for Diego Armando Salinas Lugo — AI & Machine Learning Engineer.",
+    resumeDescription: "Curriculum vitae for Diego Armando Salinas Lugo — Machine Learning & Artificial Intelligence Engineer.",
     resumeLocationLine:
       "Mexican citizen · Monterrey, Mexico · TN visa eligible (USMCA) for United States roles · Open to relocation and remote",
     resumeSections: {
@@ -192,7 +192,7 @@ export const ui: Record<Locale, Ui> = {
     langLevel: { Native: "Native", Professional: "Professional", Basic: "Basic" },
     languageNames: { Spanish: "Spanish", English: "English", German: "German" },
     metadataDescription:
-      "AI & Machine Learning Engineer. Incident root cause analysis platforms on SAP BTP, founder of ARMATUS (shipped iOS), MSc Artificial Intelligence with Distinction. Multi-source data, LLMs, and AI agents for Problem Managers and internal SAP teams.",
+      "Machine Learning & Artificial Intelligence Engineer. Incident root cause analysis platforms on SAP BTP, founder of ARMATUS (shipped iOS), MSc Artificial Intelligence with Distinction. Multi-source data, LLMs, and AI agents for Problem Managers and internal SAP teams.",
   },
   es: {
     skip: "Saltar al contenido",
@@ -247,7 +247,7 @@ export const ui: Record<Locale, Ui> = {
     resumeBanner: "Formato ATS: una columna, encabezados estándar, sin tablas ni gráficos.",
     resumeTitle: "Currículum",
     resumeDescription:
-      "Currículum de Diego Armando Salinas Lugo — Ingeniero de IA y Machine Learning.",
+      "Currículum de Diego Armando Salinas Lugo — Machine Learning & Artificial Intelligence Engineer.",
     resumeLocationLine:
       "Ciudadano mexicano · Monterrey, México · Elegible a visa TN (T-MEC) para Estados Unidos · Abierto a reubicación y remoto",
     resumeSections: {
@@ -307,7 +307,7 @@ export const ui: Record<Locale, Ui> = {
     langLevel: { Native: "Nativo", Professional: "Profesional", Basic: "Básico" },
     languageNames: { Spanish: "Español", English: "Inglés", German: "Alemán" },
     metadataDescription:
-      "Ingeniero de IA y Machine Learning. Plataformas de análisis de causa raíz de incidentes sobre SAP BTP, fundador de ARMATUS (iOS en producción), MSc in Artificial Intelligence with Distinction. Datos de varias fuentes, LLMs y agentes de IA para Problem Managers y equipos internos de SAP.",
+      "Machine Learning & Artificial Intelligence Engineer. Plataformas de análisis de causa raíz de incidentes sobre SAP BTP, fundador de ARMATUS (iOS en producción), MSc in Artificial Intelligence with Distinction. Datos de varias fuentes, LLMs y agentes de IA para Problem Managers y equipos internos de SAP.",
   },
 };
 

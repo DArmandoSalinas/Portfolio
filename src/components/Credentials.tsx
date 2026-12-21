@@ -129,7 +129,7 @@ export function Credentials({
       {
         id: "innoweeks",
         title: innoweeks?.title ?? "SAP Innoweeks 2026 — 1st Place Overall",
-        issuer: innoweeks?.issuer ?? "SAP Labs Latin America",
+        issuer: innoweeks?.issuer ?? "SAP Labs Latin America (Monterrey)",
         meta: innoweeks?.year ?? "Aug 2026",
         note: innoweeks?.takeaway ?? "",
         image: innoweeks?.image,

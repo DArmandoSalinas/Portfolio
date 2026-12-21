@@ -1,6 +1,6 @@
 # Diego Armando Salinas Lugo — Portfolio
 
-Personal site for an AI & Machine Learning engineer. White paper, cobalt signal.
+Personal site for a Machine Learning & Artificial Intelligence Engineer. White paper, cobalt signal.
 The register of a calibration lab: graph paper, a living waveform drawn from the
 HRV and machine-health work, numbers you can audit.
 
