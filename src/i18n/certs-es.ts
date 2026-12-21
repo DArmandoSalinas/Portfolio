@@ -36,7 +36,7 @@ export const certificationsEs: CertGroup[] = [
         issuer: "SAP",
         year: "2026",
         takeaway:
-          "Credencial oficial de SAP (C_AIG) que confirma las habilidades para extender aplicaciones de SAP BTP con grandes modelos de lenguaje a través de SAP AI Core, SAP AI Launchpad y el generative AI hub. El examen es basado en desempeño: los candidatos completan tareas reales de configuración y prompting en un tenant vivo de Launchpad, no teoría de opción múltiple. La cobertura se pondera hacia el generative AI hub (plantillas de prompt, orquestación, selección de modelo), fundamentos de LLM y técnicas de aplicación, flujos de AI Core (entrenar, servir, operar) y la estrategia de SAP Business AI. Es el mismo stack usado en el rol actual en SAP para el reporte automatizado de fallas técnicas.",
+          "Credencial oficial de SAP (C_AIG) que confirma las habilidades para extender aplicaciones de SAP BTP con grandes modelos de lenguaje a través de SAP AI Core, SAP AI Launchpad y el generative AI hub. El examen es basado en desempeño: los candidatos completan tareas reales de configuración y prompting en un tenant vivo de Launchpad, no teoría de opción múltiple. La cobertura se pondera hacia el generative AI hub (plantillas de prompt, orquestación, selección de modelo), fundamentos de LLM y técnicas de aplicación, flujos de AI Core (entrenar, servir, operar) y la estrategia de SAP Business AI. Es el mismo stack usado en el rol actual en SAP para el análisis de causa raíz de incidentes.",
         image: "/certs/sap-genai.jpg",
         featured: true,
       },
@@ -67,22 +67,6 @@ export const certificationsEs: CertGroup[] = [
         takeaway:
           "Capacitación de Google más allá de los dashboards por defecto de GA4: Explorations, segmentos, comparaciones y reportes custom para cortar el tráfico de producto por cohorte, path y evento, no por un overview enlatado. Complementa la certificación de Skillshop con la capa de análisis que los hiring managers piden de verdad: no solo «¿está Analytics instalado?», sino «¿qué hicieron los usuarios?».",
         image: "/certs/ga4-deep-dive.jpg",
-      },
-    ],
-  },
-  {
-    group: "Especialización",
-    blurb: "Programas de varios cursos con un capstone calificado.",
-    items: [
-      {
-        id: "ml-spec",
-        title: "Machine Learning Specialization",
-        issuer: "Stanford Online & DeepLearning.AI",
-        year: "sep 2024",
-        takeaway:
-          "La especialización de tres cursos de Andrew Ng — la sucesora reconstruida, en Python, del curso original de Stanford ML. Aprendizaje supervisado (regresión lineal y logística, regularización) en NumPy y scikit-learn; redes neuronales, árboles de decisión y ensembles en TensorFlow; luego aprendizaje no supervisado, recommenders y reinforcement learning. Énfasis a lo largo en evaluación, un enfoque data-centric para mejorar el desempeño, y las prácticas usadas para poner modelos en producción más que solo derivarlos. Los tres cursos constitutivos se listan individualmente abajo, cada uno con su certificado verificado.",
-        url: "https://coursera.org/verify/TXOIBDQHPBCO",
-        image: "/certs/ml-specialization.jpg",
       },
     ],
   },

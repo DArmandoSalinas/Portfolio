@@ -14,20 +14,20 @@ export type Role = {
 export const experience: Role[] = [
   {
     num: "01",
-    title: "Machine Learning & AI Engineer",
+    title: "AI Developer / Machine Learning & AI Engineer",
     org: "SAP",
     period: "Jan 2026 — Present",
-    location: "San Pedro Garza García, NL",
+    location: "SAP Labs Latin America, Monterrey",
     current: true,
     summary:
-      "I ship Generative AI on SAP BTP at Labs Latin America Monterrey. In 2026 our team of 14 won Innoweeks — 1st place overall, Best Pitch, Best Popular Support — the first Mexican team to take the competition.",
+      "I build and operate AI-powered incident Root Cause Analysis platforms on SAP BTP at SAP Labs Latin America, Monterrey. Incident data from multiple enterprise sources is extracted, preprocessed, and reasoned over with LLMs and AI agents so Problem Managers and internal SAP teams get clear, actionable root-cause outputs.",
     points: [
-      "On ReflexIA, a five-week sprint for Tecmilenio against five Brazilian teams, I built the Gen AI microservice from scratch: speech-to-text, TTS and voice-to-voice (ElevenLabs), an MCP server of agent-callable tools, and GraphRAG on SAP HANA Cloud so the model could query policies and approval chains in context.",
-      "I built the voice and chat UI in SAPUI5 TypeScript, Joule-style.",
-      "Tecmilenio validated the replacement of a 14-year-old, 5+ platform budget-approval stack: $3.9M saved annually, 3,750 hours returned to educators, enough to fund 518 student scholarships a year.",
-      "Day to day I design and deploy generative AI that automates technical fault reporting on SAP Business AI, AI Core, AI Launchpad and the generative AI hub. SAP Certified — Generative AI Developer.",
+      "I collect and extract incident data from multiple enterprise sources, then run preprocessing pipelines with AI tools, LLMs, and AI agents on SAP Business AI, AI Core, AI Launchpad, and Generative AI Hub.",
+      "The platforms deliver root-cause analysis for Problem Managers and internal SAP engineering and operations teams, significantly reducing incident investigation and analysis turnaround times.",
+      "Supporting highlight: at SAP Innoweeks 2026 our 14-person team took 1st place overall, Best Pitch, and Best Popular Support — the first Mexican team to win. On ReflexIA I built the Gen AI microservice (speech-to-text, TTS, and voice-to-voice), an MCP tool server, GraphRAG on SAP HANA Cloud, and the Joule-style SAPUI5 TypeScript UI.",
+      "Tecmilenio validated replacing a 14-year-old, 5+ platform budget-approval stack: $3.9M saved annually, 3,750 hours returned to educators, enough to fund 518 student scholarships a year.",
     ],
-    tags: ["Generative AI", "SAP BTP", "GraphRAG", "MCP", "SAPUI5"],
+    tags: ["Root Cause Analysis", "SAP BTP", "LLMs", "AI agents", "Generative AI Hub"],
   },
   {
     num: "02",

@@ -21,7 +21,7 @@ const es: Education[] = [
     certificateAlt: "Título de MSc in Artificial Intelligence, University of Essex",
   },
   {
-    degree: "Ingeniero en Mecatrónica",
+    degree: "Ingeniería en Mecatrónica",
     school: "Tecnológico de Monterrey",
     period: "2021 — 2025",
     location: "Monterrey, MX",
@@ -36,6 +36,21 @@ const es: Education[] = [
     ],
     certificate: "/certs/tec-mecatronica.jpg",
     certificateAlt: "Título de Ingeniero en Mecatrónica, Tecnológico de Monterrey",
+  },
+  {
+    degree: "Machine Learning Specialization",
+    school: "DeepLearning.AI & Stanford Online",
+    period: "sep 2024",
+    detail:
+      "La especialización de tres cursos de Andrew Ng — aprendizaje supervisado, redes neuronales y ensembles, luego aprendizaje no supervisado, recommenders y reinforcement learning — con un capstone calificado a lo largo del programa. Los mismos hábitos de evaluación usados después en la tesis de Essex, el monitor de RUL y el trabajo de ML en producción.",
+    coursework: [
+      "Supervised Machine Learning: Regression and Classification",
+      "Advanced Learning Algorithms",
+      "Unsupervised Learning, Recommenders, Reinforcement Learning",
+    ],
+    certificate: "/certs/ml-specialization.jpg",
+    certificateAlt:
+      "Certificado de Machine Learning Specialization, DeepLearning.AI y Stanford Online",
   },
 ];
 

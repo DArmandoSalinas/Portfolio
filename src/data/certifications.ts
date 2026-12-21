@@ -48,7 +48,7 @@ export const certifications: CertGroup[] = [
         issuer: "SAP",
         year: "2026",
         takeaway:
-          "Official SAP credential (C_AIG) confirming the skills to extend SAP BTP applications with leading large language models through SAP AI Core, SAP AI Launchpad and the generative AI hub. The exam is performance-based: candidates complete real configuration and prompting tasks in a live Launchpad tenant rather than answering multiple-choice theory. Coverage is weighted toward the generative AI hub (prompt templates, orchestration, model selection), LLM fundamentals and application techniques, AI Core workflows (train, serve, operate), and SAP Business AI strategy. This is the same stack used in the current SAP role for automated technical fault reporting.",
+          "Official SAP credential (C_AIG) confirming the skills to extend SAP BTP applications with leading large language models through SAP AI Core, SAP AI Launchpad and the generative AI hub. The exam is performance-based: candidates complete real configuration and prompting tasks in a live Launchpad tenant rather than answering multiple-choice theory. Coverage is weighted toward the generative AI hub (prompt templates, orchestration, model selection), LLM fundamentals and application techniques, AI Core workflows (train, serve, operate), and SAP Business AI strategy. This is the same stack used in the current SAP role for incident root cause analysis.",
         image: "/certs/sap-genai.jpg",
         featured: true,
       },
@@ -79,22 +79,6 @@ export const certifications: CertGroup[] = [
         takeaway:
           "Follow-on Google training beyond the default GA4 dashboards: Explorations, segments, comparisons and custom reporting so product traffic can be sliced by cohort, path and event rather than by a canned overview. Complements the Skillshop certification with the analysis layer hiring managers actually ask for — not just 'is Analytics installed', but 'what did users do'.",
         image: "/certs/ga4-deep-dive.jpg",
-      },
-    ],
-  },
-  {
-    group: "Specialization",
-    blurb: "Multi-course programs with a graded capstone.",
-    items: [
-      {
-        id: "ml-spec",
-        title: "Machine Learning Specialization",
-        issuer: "Stanford Online & DeepLearning.AI",
-        year: "Sep 2024",
-        takeaway:
-          "Andrew Ng's three-course specialization — the rebuilt, Python-based successor to the original Stanford ML course. Supervised learning (linear and logistic regression, regularization) in NumPy and scikit-learn; neural networks, decision trees and ensembles in TensorFlow; then unsupervised learning, recommenders and reinforcement learning. Emphasis throughout on evaluation, a data-centric approach to improving performance, and the practices used to ship models rather than only derive them. The three constituent courses are listed individually below, each with its own verified certificate.",
-        url: "https://coursera.org/verify/TXOIBDQHPBCO",
-        image: "/certs/ml-specialization.jpg",
       },
     ],
   },

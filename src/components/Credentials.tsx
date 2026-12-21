@@ -26,6 +26,55 @@ type Headline = {
   ratio?: string;
 };
 
+const EDUCATION_IDS = ["msc", "mecatronica", "ml-spec"] as const;
+const AWARD_HEADLINE_IDS = ["sap-genai", "innoweeks", "rockwell"] as const;
+
+function HeadlineGrid({
+  items,
+  have,
+  onOpen,
+}: {
+  items: Headline[];
+  have: Set<string>;
+  onOpen: (shown: Shown) => void;
+}) {
+  return (
+    <ul className="grid gap-6 lg:grid-cols-2">
+      {items.map((h, i) => (
+        <Reveal as="li" key={h.id} index={i} className="h-full">
+          <article className="plate plate-link flex h-full flex-col overflow-hidden p-0">
+            {h.image && (
+              <CertImage
+                src={h.image}
+                alt={h.alt}
+                exists={have.has(h.image)}
+                issuer={h.issuer}
+                onOpen={
+                  have.has(h.image)
+                    ? () => onOpen({ src: h.image!, caption: `${h.title} — ${h.issuer}` })
+                    : undefined
+                }
+                ratio={h.ratio ?? "aspect-[4/3]"}
+                className="w-full rounded-none"
+              />
+            )}
+            <div className="min-w-0 px-5 py-5 sm:px-6 sm:py-6">
+              <h3 className="font-display text-[clamp(1.2rem,2.1vw,1.45rem)] font-semibold leading-[1.2] tracking-[-0.02em] text-ink text-pretty">
+                {h.title}
+              </h3>
+              <p className="mt-2 text-[15px] font-medium text-body">{h.issuer}</p>
+              <p className="readout mt-1 text-[13px] text-muted">{h.meta}</p>
+              <p className="mt-3 text-[15px] leading-[1.6] text-muted text-pretty">
+                {h.note}
+              </p>
+            </div>
+          </article>
+        </Reveal>
+      ))}
+    </ul>
+  );
+}
+
 export function Credentials({
   available,
   locale,
@@ -45,35 +94,37 @@ export function Credentials({
   const closeShown = useCallback(() => setShown(null), []);
   const have = useMemo(() => new Set(available), [available]);
 
-  const headlines = useMemo<Headline[]>(() => {
+  const educationHeadlines = useMemo<Headline[]>(() => {
+    return education.map((item, i) => {
+      const distinction = item.distinction ? ` · ${item.distinction}` : "";
+      return {
+        id: EDUCATION_IDS[i] ?? item.degree,
+        title: item.degree,
+        issuer: item.school,
+        meta: `${item.period}${distinction}`,
+        note: item.detail,
+        image: item.certificate,
+        alt: item.certificateAlt ?? item.degree,
+        ratio: i < 2 ? "aspect-[4/5]" : "aspect-[4/3]",
+      };
+    });
+  }, [education]);
+
+  const awardHeadlines = useMemo<Headline[]>(() => {
     const flat = certifications.flatMap((g) => g.items);
     const sap = flat.find((c) => c.id === "sap-genai");
     const innoweeks = flat.find((c) => c.id === "innoweeks");
     const rockwell = flat.find((c) => c.id === "rockwell");
-    const distinction = education[0].distinction
-      ? ` · ${education[0].distinction}`
-      : "";
 
     return [
       {
-        id: "msc",
-        title: education[0].degree,
-        issuer: education[0].school,
-        meta: `${education[0].period}${distinction}`,
-        note: education[0].detail,
-        image: education[0].certificate,
-        alt: education[0].certificateAlt ?? education[0].degree,
-        ratio: "aspect-[4/5]",
-      },
-      {
-        id: "mecatronica",
-        title: education[1].degree,
-        issuer: education[1].school,
-        meta: education[1].period,
-        note: education[1].detail,
-        image: education[1].certificate,
-        alt: education[1].certificateAlt ?? education[1].degree,
-        ratio: "aspect-[4/5]",
+        id: "sap",
+        title: sap?.title ?? "SAP Certified Associate — SAP Generative AI Developer",
+        issuer: sap?.issuer ?? "SAP",
+        meta: sap?.year ?? "2026",
+        note: sap?.takeaway ?? "",
+        image: sap?.image,
+        alt: "SAP Generative AI Developer certificate",
       },
       {
         id: "innoweeks",
@@ -85,17 +136,8 @@ export function Credentials({
         alt: "SAP Innoweeks 2026 awards — Winner, Best Pitch, Best Popular Support",
       },
       {
-        id: "sap",
-        title: sap?.title ?? "SAP Certified — Generative AI Developer",
-        issuer: sap?.issuer ?? "SAP",
-        meta: sap?.year ?? "2026",
-        note: sap?.takeaway ?? "",
-        image: sap?.image,
-        alt: "SAP Generative AI Developer certificate",
-      },
-      {
         id: "rockwell",
-        title: rockwell?.title ?? "Rockwell Automation recognition",
+        title: rockwell?.title ?? "Rockwell Automation — Integration Project Recognition",
         issuer: rockwell?.issuer ?? "Rockwell Automation",
         meta: rockwell?.year ?? "Dec 2025",
         note: rockwell?.takeaway ?? "",
@@ -103,9 +145,9 @@ export function Credentials({
         alt: "Rockwell Automation recognition certificate",
       },
     ];
-  }, [certifications, education]);
+  }, [certifications]);
 
-  const headlineIds = new Set(["innoweeks", "sap-genai", "rockwell"]);
+  const headlineIds = new Set<string>(AWARD_HEADLINE_IDS);
   const archive = certifications
     .map((g) => ({ ...g, items: g.items.filter((c) => !headlineIds.has(c.id)) }))
     .filter((g) => g.items.length > 0);
@@ -124,39 +166,15 @@ export function Credentials({
           meta={t.onFile(certCount + education.length)}
         />
 
-        <ul className="grid gap-6 lg:grid-cols-2">
-          {headlines.map((h, i) => (
-            <Reveal as="li" key={h.id} index={i} className="h-full">
-              <article className="plate plate-link flex h-full flex-col overflow-hidden p-0">
-                {h.image && (
-                  <CertImage
-                    src={h.image}
-                    alt={h.alt}
-                    exists={have.has(h.image)}
-                    issuer={h.issuer}
-                    onOpen={
-                      have.has(h.image)
-                        ? () => setShown({ src: h.image!, caption: `${h.title} — ${h.issuer}` })
-                        : undefined
-                    }
-                    ratio={h.ratio ?? "aspect-[4/3]"}
-                    className="w-full rounded-none"
-                  />
-                )}
-                <div className="min-w-0 px-5 py-5 sm:px-6 sm:py-6">
-                  <h3 className="font-display text-[clamp(1.2rem,2.1vw,1.45rem)] font-semibold leading-[1.2] tracking-[-0.02em] text-ink text-pretty">
-                    {h.title}
-                  </h3>
-                  <p className="mt-2 text-[15px] font-medium text-body">{h.issuer}</p>
-                  <p className="readout mt-1 text-[13px] text-muted">{h.meta}</p>
-                  <p className="mt-3 text-[15px] leading-[1.6] text-muted text-pretty">
-                    {h.note}
-                  </p>
-                </div>
-              </article>
-            </Reveal>
-          ))}
-        </ul>
+        <div>
+          <p className="label mb-6">{t.educationHeading}</p>
+          <HeadlineGrid items={educationHeadlines} have={have} onOpen={setShown} />
+        </div>
+
+        <div className="mt-16">
+          <p className="label mb-6">{t.awardsHeading}</p>
+          <HeadlineGrid items={awardHeadlines} have={have} onOpen={setShown} />
+        </div>
 
         <Reveal className="mt-16 grid gap-x-12 gap-y-8 border-t border-line pt-8 md:grid-cols-2">
           <div>

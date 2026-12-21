@@ -8,8 +8,8 @@ export const site = {
    * Two beats: what ships, then the path that made it possible.
    */
   bio: [
-    "I build machine-learning systems end to end: the model, the API, the interface, and the cloud they run on.",
-    "I studied mechatronics at Tecnológico de Monterrey and an MSc in Artificial Intelligence with Distinction at Essex. I work on Generative AI at SAP — 1st place at Innoweeks 2026 — and I founded ARMATUS, a training coach on iOS.",
+    "I build AI-powered incident root cause analysis platforms on SAP BTP for Problem Managers and internal SAP teams.",
+    "Multi-source data extraction, preprocessing, LLMs, and AI agents — with an MSc in Artificial Intelligence (Distinction, University of Essex), Mechatronics Engineering from Tecnológico de Monterrey, 1st place at SAP Innoweeks 2026, and ARMATUS, a production iOS AI training coach I founded.",
   ],
   location: "Monterrey, MX",
   workAuth: "Open to US roles and project work — TN visa eligible",

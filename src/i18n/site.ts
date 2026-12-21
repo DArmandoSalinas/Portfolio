@@ -12,8 +12,8 @@ export const siteCopy: Record<Locale, SiteCopy> = {
   en: {
     role: "AI & Machine Learning Engineer",
     bio: [
-      "I build machine-learning systems end to end: the model, the API, the interface, and the cloud they run on.",
-      "I studied mechatronics at Tecnológico de Monterrey and an MSc in Artificial Intelligence with Distinction at Essex. I work on Generative AI at SAP — 1st place at Innoweeks 2026 — and I founded ARMATUS, a training coach on iOS.",
+      "I build AI-powered incident root cause analysis platforms on SAP BTP for Problem Managers and internal SAP teams.",
+      "Multi-source data extraction, preprocessing, LLMs, and AI agents — with an MSc in Artificial Intelligence (Distinction, University of Essex), Mechatronics Engineering from Tecnológico de Monterrey, 1st place at SAP Innoweeks 2026, and ARMATUS, a production iOS AI training coach I founded.",
     ],
     workAuth: "Open to US roles and project work — TN visa eligible",
     languages: [
@@ -31,8 +31,8 @@ export const siteCopy: Record<Locale, SiteCopy> = {
   es: {
     role: "Ingeniero de IA y Machine Learning",
     bio: [
-      "Construyo sistemas de machine learning de punta a punta: el modelo, la API, la interfaz y la nube donde corren.",
-      "Estudié mecatrónica en el Tecnológico de Monterrey y un MSc in Artificial Intelligence with Distinction en Essex. Trabajo en IA generativa en SAP — 1.er lugar en Innoweeks 2026 — y fundé ARMATUS, un coach de entrenamiento en iOS.",
+      "Construyo plataformas de análisis de causa raíz de incidentes impulsadas por IA sobre SAP BTP para Problem Managers y equipos internos de SAP.",
+      "Extracción de datos de varias fuentes, preprocesamiento, LLMs y agentes de IA — con un MSc in Artificial Intelligence (Distinction, University of Essex), Ingeniería en Mecatrónica del Tecnológico de Monterrey, 1.er lugar en SAP Innoweeks 2026 y ARMATUS, un coach de entrenamiento con IA en iOS en producción que fundé.",
     ],
     workAuth: "Abierto a roles en EE. UU. y a proyectos — elegible a visa TN",
     languages: [

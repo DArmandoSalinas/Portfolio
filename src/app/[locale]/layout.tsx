@@ -55,6 +55,8 @@ export async function generateMetadata({
       "Machine Learning Engineer",
       "Generative AI",
       "SAP Business AI",
+      "Root Cause Analysis",
+      "SAP BTP",
       "MLOps",
       "RAG",
       "Predictive maintenance",
