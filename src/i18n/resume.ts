@@ -1,4 +1,5 @@
 import {
+  cvAwards,
   cvCerts,
   cvEducation,
   cvProjects,
@@ -13,18 +14,18 @@ import {
 import type { Locale } from "./config";
 
 const summaryEs =
-  "Ingeniero de IA y Machine Learning, MSc in Artificial Intelligence (Distinction). Entrega sistemas completos — pipeline de datos, modelo, API, interfaz, nube — no notebooks. Construye IA generativa en SAP — 1.er lugar en Innoweeks 2026 con ReflexIA — y fundó ARMATUS, un coach de iOS en producción. Formación en mecatrónica: procesamiento de señales, analítica predictiva y monitoreo en tiempo real.";
+  "Ingeniero de IA y Machine Learning que construye plataformas de análisis de causa raíz de incidentes sobre SAP BTP — extracción de datos de varias fuentes, preprocesamiento, LLMs y agentes de IA para Problem Managers y equipos internos de SAP. MSc Artificial Intelligence (Distinction, University of Essex); Ingeniería en Mecatrónica, Tecnológico de Monterrey. 1.er lugar general en SAP Innoweeks 2026. Fundador de ARMATUS, un coach de entrenamiento con IA en iOS en producción.";
 
 const rolesEs: CvRole[] = [
   {
-    title: "Ingeniero de IA y Machine Learning",
-    org: "SAP",
+    title: "Desarrollador de IA / Ingeniero de Machine Learning e IA",
+    org: "SAP Labs Latin America",
     period: "ene 2026 — Actualidad",
-    location: "San Pedro Garza García, N.L., México",
+    location: "Monterrey, México",
     bullets: [
-      "Gané SAP Innoweeks 2026 (1.er lugar general, Best Pitch, Best Popular Support; primer equipo mexicano en ganar) en un sprint de 14 personas en Labs Monterrey. Construí el microservicio Gen AI de ReflexIA desde cero — STT, TTS y voz a voz (ElevenLabs), un servidor de herramientas MCP, GraphRAG en SAP HANA Cloud y una UI SAPUI5 TypeScript estilo Joule.",
+      "Construyo y opero plataformas de análisis de causa raíz de incidentes impulsadas por IA sobre SAP BTP: extraigo datos de incidente de varias fuentes empresariales, corro pipelines de preprocesamiento con herramientas de IA, LLMs y agentes de IA sobre SAP Business AI, AI Core, AI Launchpad y Generative AI Hub, y entrego salidas de causa raíz accionables para Problem Managers y equipos internos de SAP — reduciendo de forma significativa los tiempos de investigación y análisis.",
+      "Distinción de apoyo en SAP Innoweeks 2026: 1.er lugar general, Best Pitch, Best Popular Support; primer equipo mexicano en ganar. Construí el microservicio Gen AI de ReflexIA — STT, TTS y voz a voz (ElevenLabs), un servidor de herramientas MCP, GraphRAG en SAP HANA Cloud y una UI SAPUI5 TypeScript estilo Joule.",
       "Tecmilenio validó el impacto de reemplazar un stack de aprobaciones de 14 años en 5+ plataformas: $3.9M de ahorro anual, 3,750 horas devueltas a educadores, equivalentes a 518 becas estudiantiles al año.",
-      "Diseño y despliego IA generativa que automatiza el reporte de fallas técnicas sobre SAP Business AI, AI Core, AI Launchpad y el generative AI hub. Certified SAP Generative AI Developer (2026).",
     ],
   },
   {
@@ -136,35 +137,35 @@ const educationEs = [
     ],
   },
   {
-    degree: "Ingeniero en Mecatrónica",
+    degree: "Ingeniería en Mecatrónica",
     school: "Tecnológico de Monterrey, México",
     period: "2021 — 2025",
     notes: ["Materias: sistemas de control, automatización industrial, diseño de robots, manufactura."],
   },
+  {
+    degree: "Machine Learning Specialization",
+    school: "DeepLearning.AI & Stanford Online",
+    period: "sep 2024",
+    notes: [
+      "Aprendizaje supervisado, redes neuronales y ensembles, aprendizaje no supervisado, recommenders y reinforcement learning.",
+    ],
+  },
+];
+
+const awardsEs = [
+  "SAP Certified Associate — SAP Generative AI Developer (2026)",
+  "SAP Innoweeks 2026 — 1.er lugar general, Best Pitch, Best Popular Support (primer equipo mexicano en ganar)",
+  "1.er lugar — Tec Expo Ingenierías, Tecnológico de Monterrey (2025)",
+  "Rockwell Automation Integration Recognition — Tec de Monterrey (2025)",
 ];
 
 const certsEs: CvCertGroup[] = [
   {
     group: "Profesional",
     items: [
-      "SAP Certified Associate — Generative AI Developer (2026)",
       "SQL for Data Science with Python — IBM (2026)",
       "Google Analytics Certification — Google (2025)",
       "GA4 Data and Reports — Google (2025)",
-    ],
-  },
-  {
-    group: "Distinciones",
-    items: [
-      "SAP Innoweeks 2026 — 1.er lugar general, Best Pitch, Best Popular Support (primer equipo mexicano en ganar)",
-      "1.er lugar — Tec Expo Ingenierías, Tecnológico de Monterrey (2025)",
-      "Rockwell Automation Integration Recognition — Tec de Monterrey (2025)",
-    ],
-  },
-  {
-    group: "Especialización",
-    items: [
-      "Machine Learning Specialization — Stanford & DeepLearning.AI (2024)",
     ],
   },
   {
@@ -197,6 +198,7 @@ export function getResume(locale: Locale) {
       projects: projectsEs,
       skills: skillsEs,
       education: educationEs,
+      awards: awardsEs,
       certs: certsEs,
       spoken: "Español (nativo), inglés (profesional), alemán (básico)",
     };
@@ -207,6 +209,7 @@ export function getResume(locale: Locale) {
     projects: cvProjects,
     skills: cvSkills,
     education: cvEducation,
+    awards: cvAwards,
     certs: cvCerts,
     spoken: cvSpokenLanguages,
   };

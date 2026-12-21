@@ -46,4 +46,5 @@ It still shows the ID photo, handwritten signature and folio — that is
 intentional after the owner asked for it on the site.
 
 **Format:** JPG or PNG, roughly 4:3, at least 1000px wide. Filenames are declared
-in `src/data/certifications.ts` and `src/data/education.ts`.
+in `src/data/certifications.ts` and `src/data/education.ts`. The Machine Learning
+Specialization scan is referenced from Education.

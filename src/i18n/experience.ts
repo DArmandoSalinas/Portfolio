@@ -4,20 +4,20 @@ import type { Locale } from "./config";
 const es: Role[] = [
   {
     num: "01",
-    title: "Ingeniero de Machine Learning e IA",
+    title: "Desarrollador de IA / Ingeniero de Machine Learning e IA",
     org: "SAP",
     period: "ene 2026 — Actualidad",
-    location: "San Pedro Garza García, N.L.",
+    location: "SAP Labs Latin America, Monterrey",
     current: true,
     summary:
-      "Despliego IA generativa sobre SAP BTP en Labs Latin America Monterrey. En 2026 nuestro equipo de 14 ganó Innoweeks — 1.er lugar general, Best Pitch, Best Popular Support — el primer equipo mexicano en ganar la competencia.",
+      "Construyo y opero plataformas de análisis de causa raíz de incidentes impulsadas por IA sobre SAP BTP en SAP Labs Latin America, Monterrey. Extraigo datos de incidente de varias fuentes empresariales, los preproceso y los razono con LLMs y agentes de IA para que Problem Managers y equipos internos de SAP reciban salidas de causa raíz claras y accionables.",
     points: [
-      "En ReflexIA, un sprint de cinco semanas para Tecmilenio contra cinco equipos de Brasil, construí el microservicio de Gen AI desde cero: speech-to-text, TTS y voz a voz (ElevenLabs), un servidor MCP de herramientas invocables por el agente, y GraphRAG sobre SAP HANA Cloud para que el modelo consultara políticas y cadenas de aprobación en contexto.",
-      "Construí la UI de voz y chat en SAPUI5 TypeScript, estilo Joule.",
+      "Recolecto y extraigo datos de incidente de varias fuentes empresariales, y corro pipelines de preprocesamiento con herramientas de IA, LLMs y agentes de IA sobre SAP Business AI, AI Core, AI Launchpad y Generative AI Hub.",
+      "Las plataformas entregan análisis de causa raíz para Problem Managers y equipos internos de ingeniería y operaciones de SAP, reduciendo de forma significativa los tiempos de investigación y análisis de incidentes.",
+      "Distinción de apoyo: en SAP Innoweeks 2026 nuestro equipo de 14 obtuvo 1.er lugar general, Best Pitch y Best Popular Support — el primer equipo mexicano en ganar. En ReflexIA construí el microservicio de Gen AI (speech-to-text, TTS y voz a voz), un servidor de herramientas MCP, GraphRAG sobre SAP HANA Cloud y la UI SAPUI5 TypeScript estilo Joule.",
       "Tecmilenio validó el reemplazo de un stack de aprobaciones de presupuesto de 14 años en 5+ plataformas: $3.9M ahorrados al año, 3,750 horas devueltas a educadores, suficientes para financiar 518 becas estudiantiles al año.",
-      "En el día a día diseño y despliego IA generativa que automatiza el reporte de fallas técnicas sobre SAP Business AI, AI Core, AI Launchpad y el generative AI hub. SAP Certified — Generative AI Developer.",
     ],
-    tags: ["IA generativa", "SAP BTP", "GraphRAG", "MCP", "SAPUI5"],
+    tags: ["Análisis de causa raíz", "SAP BTP", "LLMs", "Agentes de IA", "Generative AI Hub"],
   },
   {
     num: "02",

@@ -42,6 +42,8 @@ export type Ui = {
   filterAria: string;
   shownFor: (n: number, filter: string) => string;
   mscCoursework: string;
+  educationHeading: string;
+  awardsHeading: string;
   spokenLanguages: string;
   courseraTracks: string;
   courseraBlurb: (skills: number, groups: number) => string;
@@ -58,6 +60,7 @@ export type Ui = {
     experience: string;
     projects: string;
     education: string;
+    awards: string;
     certs: string;
     spoken: string;
   };
@@ -118,6 +121,8 @@ export const ui: Record<Locale, Ui> = {
     filterAria: "Filter projects by category",
     shownFor: (n, filter) => `${n} projects shown for ${filter}.`,
     mscCoursework: "MSc coursework",
+    educationHeading: "Education",
+    awardsHeading: "Awards & Recognitions",
     spokenLanguages: "Spoken languages",
     courseraTracks: "Coursera skill tracks",
     courseraBlurb: (skills, groups) =>
@@ -136,6 +141,7 @@ export const ui: Record<Locale, Ui> = {
       experience: "Professional Experience",
       projects: "Selected Projects",
       education: "Education",
+      awards: "Awards & Recognitions",
       certs: "Certifications",
       spoken: "Spoken Languages",
     },
@@ -159,8 +165,8 @@ export const ui: Record<Locale, Ui> = {
     },
     credentials: {
       label: "Credentials",
-      title: "Education and certifications",
-      lead: "Degrees, the SAP credential, and the industrial award up front. Click a scan to open it full size.",
+      title: "Education and awards",
+      lead: "Three programs first — the Essex MSc, Tec mechatronics, and the Machine Learning Specialization — then awards and recognitions. Click a scan to open it full size.",
     },
     toolkit: {
       label: "Toolkit",
@@ -186,7 +192,7 @@ export const ui: Record<Locale, Ui> = {
     langLevel: { Native: "Native", Professional: "Professional", Basic: "Basic" },
     languageNames: { Spanish: "Spanish", English: "English", German: "German" },
     metadataDescription:
-      "AI & Machine Learning Engineer. Generative AI at SAP, founder of ARMATUS (shipped iOS), MSc Artificial Intelligence with Distinction. End-to-end ML: data, model, API, interface, cloud.",
+      "AI & Machine Learning Engineer. Incident root cause analysis platforms on SAP BTP, founder of ARMATUS (shipped iOS), MSc Artificial Intelligence with Distinction. Multi-source data, LLMs, and AI agents for Problem Managers and internal SAP teams.",
   },
   es: {
     skip: "Saltar al contenido",
@@ -229,6 +235,8 @@ export const ui: Record<Locale, Ui> = {
     filterAria: "Filtrar proyectos por categoría",
     shownFor: (n, filter) => `${n} proyectos mostrados en ${filter}.`,
     mscCoursework: "Materias del MSc",
+    educationHeading: "Educación",
+    awardsHeading: "Premios y reconocimientos",
     spokenLanguages: "Idiomas",
     courseraTracks: "Rutas de habilidad en Coursera",
     courseraBlurb: (skills, groups) =>
@@ -248,6 +256,7 @@ export const ui: Record<Locale, Ui> = {
       experience: "Experiencia profesional",
       projects: "Proyectos seleccionados",
       education: "Educación",
+      awards: "Premios y reconocimientos",
       certs: "Certificaciones",
       spoken: "Idiomas",
     },
@@ -271,8 +280,8 @@ export const ui: Record<Locale, Ui> = {
     },
     credentials: {
       label: "Credenciales",
-      title: "Educación y certificaciones",
-      lead: "Los títulos, la credencial de SAP y el reconocimiento industrial van primero. Haz clic en un escaneo para verlo a tamaño completo.",
+      title: "Educación y premios",
+      lead: "Tres programas primero — el MSc de Essex, mecatrónica en el Tec y la Machine Learning Specialization — luego premios y reconocimientos. Haz clic en un escaneo para verlo a tamaño completo.",
     },
     toolkit: {
       label: "Herramientas",
@@ -298,7 +307,7 @@ export const ui: Record<Locale, Ui> = {
     langLevel: { Native: "Nativo", Professional: "Profesional", Basic: "Básico" },
     languageNames: { Spanish: "Español", English: "Inglés", German: "Alemán" },
     metadataDescription:
-      "Ingeniero de IA y Machine Learning. IA generativa en SAP, fundador de ARMATUS (iOS en producción), MSc in Artificial Intelligence with Distinction. ML de punta a punta: datos, modelo, API, interfaz, nube.",
+      "Ingeniero de IA y Machine Learning. Plataformas de análisis de causa raíz de incidentes sobre SAP BTP, fundador de ARMATUS (iOS en producción), MSc in Artificial Intelligence with Distinction. Datos de varias fuentes, LLMs y agentes de IA para Problem Managers y equipos internos de SAP.",
   },
 };
 

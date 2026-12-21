@@ -48,7 +48,7 @@ Six sections, ordered by what a hiring manager needs first.
 | — proof rail  | Four marked points: SAP, ARMATUS, MSc Distinction, location      |
 | Work          | Five case studies (problem / system / metrics), then all 17 behind a disclosure |
 | Experience    | Four roles as two-column entries                                 |
-| Credentials   | Education + certifications merged: four headline documents, every other scan in the archive |
+| Credentials   | Education (Essex MSc, Tec mechatronics, ML Specialization), then Awards & Recognitions, then the remaining scans in the archive |
 | Toolkit       | Five tooling groups, one line each                               |
 | Contact       | The email address at display size, CV, and the other channels    |
 
@@ -61,8 +61,8 @@ All copy lives in `src/data/` — no component edits needed for routine updates.
 | `site.ts`           | Name, role, `bio` paragraphs, contact, links, nav, hero proof rail |
 | `experience.ts`     | The four roles                                                    |
 | `projects.ts`       | All projects; `SPOTLIGHT_IDS` orders the five cases; `problem` + `brief`/`body` are the case copy |
-| `certifications.ts` | Every credential, grouped                                         |
-| `education.ts`      | The two degrees and their certificates                            |
+| `certifications.ts` | Awards, the SAP credential, and remaining certificates            |
+| `education.ts`      | Essex MSc, Tec mechatronics, and the Machine Learning Specialization |
 | `stack.ts`          | Grouped tooling and the Coursera skill tracks                     |
 | `resume.ts`         | The CV — kept separate so the PDF can be tuned alone              |
 

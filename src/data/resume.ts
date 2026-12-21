@@ -3,7 +3,7 @@
  *
  * Rules applied throughout:
  *  - Standard section headings (Summary / Skills / Experience / Projects /
- *    Education / Certifications) so parsers map fields correctly.
+ *    Education / Awards & Recognitions / Certifications) so parsers map fields correctly.
  *  - Single column, no tables, no text boxes, no graphics.
  *  - Bullets follow X-Y-Z: accomplished [X] measured by [Y] by doing [Z].
  *  - Roughly two thirds of bullets carry a number; none are invented.
@@ -11,7 +11,7 @@
  */
 
 export const cvSummary =
-  "AI & Machine Learning Engineer, MSc Artificial Intelligence (Distinction). Ships complete systems — data pipeline, model, API, interface, cloud — not notebooks. Builds generative AI at SAP — 1st place at Innoweeks 2026 with ReflexIA — and founded ARMATUS, a production iOS training coach. Mechatronics background in signal processing, predictive analytics and real-time monitoring.";
+  "AI & Machine Learning Engineer building incident root cause analysis platforms on SAP BTP — multi-source data extraction, preprocessing, LLMs, and AI agents for Problem Managers and internal SAP teams. MSc Artificial Intelligence (Distinction, University of Essex); Mechatronics Engineering, Tecnológico de Monterrey. SAP Innoweeks 2026 1st place overall. Founder of ARMATUS, a production iOS AI training coach.";
 
 export type CvRole = {
   title: string;
@@ -23,14 +23,14 @@ export type CvRole = {
 
 export const cvRoles: CvRole[] = [
   {
-    title: "AI & Machine Learning Engineer",
-    org: "SAP",
+    title: "AI Developer / Machine Learning & AI Engineer",
+    org: "SAP Labs Latin America",
     period: "Jan 2026 — Present",
-    location: "San Pedro Garza García, NL, Mexico",
+    location: "Monterrey, Mexico",
     bullets: [
-      "Won SAP Innoweeks 2026 (1st place overall, Best Pitch, Best Popular Support; first Mexican winning team) as part of a 14-person Labs Monterrey sprint. Built the ReflexIA Gen AI microservice from scratch — STT, TTS and voice-to-voice (ElevenLabs), an MCP tool server, GraphRAG on SAP HANA Cloud, and a Joule-style SAPUI5 TypeScript UI.",
+      "Build and operate AI-powered incident Root Cause Analysis platforms on SAP BTP: extract incident data from multiple enterprise sources, run preprocessing pipelines with AI tools, LLMs, and AI agents on SAP Business AI, AI Core, AI Launchpad, and Generative AI Hub, and deliver actionable root-cause outputs for Problem Managers and internal SAP teams — significantly reducing investigation and analysis turnaround times.",
+      "SAP Innoweeks 2026 supporting highlight: 1st place overall, Best Pitch, Best Popular Support; first Mexican winning team. Built the ReflexIA Gen AI microservice — STT, TTS and voice-to-voice (ElevenLabs), an MCP tool server, GraphRAG on SAP HANA Cloud, and a Joule-style SAPUI5 TypeScript UI.",
       "Tecmilenio validated the impact of replacing a 14-year-old 5+ platform budget-approval stack: $3.9M annual savings, 3,750 educator hours returned, equivalent to 518 student scholarships a year.",
-      "Design and deploy generative AI that automates technical fault reporting on SAP Business AI, AI Core, AI Launchpad and the generative AI hub. Certified SAP Generative AI Developer (2026).",
     ],
   },
   {
@@ -229,17 +229,33 @@ export const cvEducation = [
     ],
   },
   {
-    degree: "B.Sc. Mechatronics Engineering",
+    degree: "B.S. Mechatronics Engineering",
     school: "Tecnológico de Monterrey, Mexico",
     period: "2021 — 2025",
     notes: ["Coursework: control systems, industrial automation, robot design, manufacturing."],
   },
+  {
+    degree: "Machine Learning Specialization",
+    school: "DeepLearning.AI & Stanford Online",
+    period: "Sep 2024",
+    notes: [
+      "Supervised learning, neural networks and ensembles, unsupervised learning, recommenders, and reinforcement learning.",
+    ],
+  },
+];
+
+export const cvAwards = [
+  "SAP Certified Associate — SAP Generative AI Developer (2026)",
+  "SAP Innoweeks 2026 — 1st place overall, Best Pitch, Best Popular Support (first Mexican team to win)",
+
+  "1st place — Tec Expo Ingenierías, Tecnológico de Monterrey (2025)",
+  "Rockwell Automation Integration Recognition — Tec de Monterrey (2025)",
 ];
 
 export type CvCertGroup = { group: string; items: string[] };
 
 /**
- * Full credential set from the site, grouped for a recruiter scan.
+ * Remaining certificates after Education and Awards & Recognitions.
  * The three Stanford ML courses are omitted: they are already the
  * Machine Learning Specialization.
  */
@@ -247,24 +263,9 @@ export const cvCerts: CvCertGroup[] = [
   {
     group: "Professional",
     items: [
-      "SAP Certified Associate — Generative AI Developer (2026)",
       "SQL for Data Science with Python — IBM (2026)",
       "Google Analytics Certification — Google (2025)",
       "GA4 Data and Reports — Google (2025)",
-    ],
-  },
-  {
-    group: "Awards",
-    items: [
-      "SAP Innoweeks 2026 — 1st place overall, Best Pitch, Best Popular Support (first Mexican team to win)",
-      "1st place — Tec Expo Ingenierías, Tecnológico de Monterrey (2025)",
-      "Rockwell Automation Integration Recognition — Tec de Monterrey (2025)",
-    ],
-  },
-  {
-    group: "Specialization",
-    items: [
-      "Machine Learning Specialization — Stanford & DeepLearning.AI (2024)",
     ],
   },
   {

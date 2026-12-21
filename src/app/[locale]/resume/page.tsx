@@ -241,6 +241,20 @@ export default async function ResumePage({
           </ol>
         </section>
 
+        <section className="mb-6">
+          <Rule label={t.resumeSections.awards} />
+          <ul className="grid gap-x-8 gap-y-0.5 sm:grid-cols-2 print:grid-cols-2 print:gap-y-0">
+            {cv.awards.map((award) => (
+              <li
+                key={award}
+                className="text-[13px] leading-[1.4] text-muted print:text-black"
+              >
+                {award}
+              </li>
+            ))}
+          </ul>
+        </section>
+
         <section>
           <Rule label={t.resumeSections.certs} />
           <div className="grid gap-3 print:gap-1">
