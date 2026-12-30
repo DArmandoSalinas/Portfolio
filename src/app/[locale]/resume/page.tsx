@@ -265,9 +265,11 @@ export default async function ResumePage({
           <div className="grid gap-3 print:gap-1">
             {cv.certs.map((g) => (
               <div key={g.group}>
-                <p className="mb-1 text-[11.5px] font-bold uppercase tracking-[0.12em] text-ink print:hidden">
-                  {g.group}
-                </p>
+                {cv.certs.length > 1 && (
+                  <p className="mb-1 text-[11.5px] font-bold uppercase tracking-[0.12em] text-ink print:hidden">
+                    {g.group}
+                  </p>
+                )}
                 <ul className="grid gap-y-0.5 print:grid-cols-1 print:gap-y-0.5">
                   {g.items.map((c) => (
                     <li

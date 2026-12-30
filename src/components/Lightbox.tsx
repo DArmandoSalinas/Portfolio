@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState, type MouseEvent } from "react";
+import { useEffect, useRef, useSyncExternalStore, type MouseEvent } from "react";
 import { createPortal } from "react-dom";
 import { ArrowLeft, ArrowRight, CloseIcon } from "./Icons";
 import { useI18n } from "@/i18n/context";
@@ -30,10 +30,11 @@ export function Lightbox({
   const onCloseRef = useRef(onClose);
   const onIndexRef = useRef(onIndex);
   const { t } = useI18n();
-  const [mounted, setMounted] = useState(false);
-
-  onCloseRef.current = onClose;
-  onIndexRef.current = onIndex;
+  const mounted = useSyncExternalStore(
+    () => () => {},
+    () => true,
+    () => false,
+  );
 
   const slides = items.length ? items : src ? [{ src, caption }] : [];
   const safeIndex = slides.length ? Math.min(Math.max(index, 0), slides.length - 1) : 0;
@@ -42,12 +43,13 @@ export function Lightbox({
 
   const indexRef = useRef(safeIndex);
   const lenRef = useRef(slides.length);
-  indexRef.current = safeIndex;
-  lenRef.current = slides.length;
 
   useEffect(() => {
-    setMounted(true);
-  }, []);
+    onCloseRef.current = onClose;
+    onIndexRef.current = onIndex;
+    indexRef.current = safeIndex;
+    lenRef.current = slides.length;
+  }, [onClose, onIndex, safeIndex, slides.length]);
 
   useEffect(() => {
     if (!open) return;

@@ -214,13 +214,10 @@ export function ProjectMedia({
     el.scrollBy({ left: dir * Math.round(el.clientWidth * 0.7), behavior: "smooth" });
   };
 
-  const openShot = useCallback(
-    (shot: GalleryShot) => {
-      const i = slides.findIndex((item) => item.src === shot.src);
-      if (i >= 0) setSlide(i);
-    },
-    [slides],
-  );
+  const openShot = (shot: GalleryShot) => {
+    const i = slides.findIndex((item) => item.src === shot.src);
+    if (i >= 0) setSlide(i);
+  };
 
   const closeShot = useCallback(() => setSlide(null), []);
 
