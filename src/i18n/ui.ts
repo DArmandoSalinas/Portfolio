@@ -134,7 +134,7 @@ export const ui: Record<Locale, Ui> = {
     resumeTitle: "Resume",
     resumeDescription: "Curriculum vitae for Diego Armando Salinas Lugo — Machine Learning & Artificial Intelligence Engineer.",
     resumeLocationLine:
-      "Mexican citizen · Monterrey, Mexico · TN visa eligible (USMCA) for United States roles · Open to relocation and remote",
+      "Mexican citizen · Monterrey, Mexico · TN visa eligible (USMCA — US) & CUSMA eligible (Canada), no H-1B lottery · Open to relocation & remote",
     resumeSections: {
       summary: "Professional Summary",
       skills: "Technical Skills",
@@ -249,7 +249,7 @@ export const ui: Record<Locale, Ui> = {
     resumeDescription:
       "Currículum de Diego Armando Salinas Lugo — Machine Learning & Artificial Intelligence Engineer.",
     resumeLocationLine:
-      "Ciudadano mexicano · Monterrey, México · Elegible a visa TN (T-MEC) para Estados Unidos · Abierto a reubicación y remoto",
+      "Ciudadano mexicano · Monterrey, México · Elegible a visa TN (T-MEC — EE. UU.) y CUSMA (Canadá), sin lotería H-1B · Abierto a reubicación y remoto",
     resumeSections: {
       summary: "Resumen profesional",
       skills: "Habilidades técnicas",

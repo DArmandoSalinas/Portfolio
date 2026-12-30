@@ -21,7 +21,7 @@ const es: Role[] = [
   },
   {
     num: "02",
-    title: "Fundador y desarrollador",
+    title: "Fundador y Desarrollador",
     org: "ARMATUS",
     orgUrl: "https://www.armatus.app/",
     period: "may 2026 — Actualidad",

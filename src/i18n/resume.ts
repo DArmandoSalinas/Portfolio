@@ -14,41 +14,40 @@ import {
 import type { Locale } from "./config";
 
 const summaryEs =
-  "Machine Learning & Artificial Intelligence Engineer que construye plataformas de análisis de causa raíz de incidentes sobre SAP BTP: extracción de datos de varias fuentes, preprocesamiento, LLMs y agentes de IA que entregan salidas claras a Problem Managers y equipos internos de SAP, y acortan el tiempo de análisis. MSc Artificial Intelligence (Distinction, University of Essex); Ingeniería en Mecatrónica, Tecnológico de Monterrey. 1.er lugar en SAP Innoweeks 2026. Fundador de ARMATUS, un coach de entrenamiento con IA en iOS, en producción.";
+  "Machine Learning & Artificial Intelligence Engineer en SAP (Global Cloud Operations) construyendo plataformas de análisis de causa raíz de incidentes en producción sobre SAP BTP con LLMs, agentes de IA y pipelines empresariales multifuente con equipos en Alemania y EE.UU. MSc Artificial Intelligence con Distinction (University of Essex) e Ingeniería en Mecatrónica (Tecnológico de Monterrey). 1.er lugar en SAP Innoweeks 2026 ($3.9M de impacto validado), 5 reconocimientos internos de SAP (2026) y Founder & Developer en solitario de ARMATUS, coach de entrenamiento iOS con IA generativa en producción.";
 
 const rolesEs: CvRole[] = [
   {
     title: "Machine Learning & Artificial Intelligence Engineer",
-    org: "SAP",
+    org: "SAP (Global Cloud Operations)",
     period: "ene 2026 — Actualidad",
-    location: "Monterrey, México",
+    location: "Monterrey, México (colaboración con equipos en Alemania y EE.UU.)",
     bullets: [
-      "Construyo y opero plataformas de análisis de causa raíz de incidentes con IA sobre SAP BTP: extraigo datos de incidentes de varias fuentes empresariales, los preproceso con herramientas de IA, LLMs y agentes de IA sobre SAP Business AI, AI Core, AI Launchpad y Generative AI Hub, y entrego una causa raíz clara a Problem Managers y equipos internos de SAP, reduciendo el tiempo de análisis.",
-      "Además, en SAP Innoweeks 2026: 1.er lugar general, Best Pitch y Best Popular Support; primer equipo mexicano en ganar. Construí el microservicio Gen AI de ReflexIA — STT, TTS y voz a voz (ElevenLabs), un servidor de herramientas MCP, GraphRAG en SAP HANA Cloud y una UI en SAPUI5 TypeScript, estilo Joule.",
-      "Tecmilenio validó el impacto de reemplazar un stack de aprobaciones de 14 años en 5+ plataformas: $3.9M de ahorro anual, 3,750 horas devueltas a educadores, equivalentes a 518 becas estudiantiles al año.",
+      "Construyo y opero plataformas de análisis de causa raíz (RCA) de incidentes con IA sobre SAP BTP, extrayendo datos empresariales multifuente y preprocesándolos con LLMs y agentes de IA en SAP Business AI, SAP AI Core, SAP AI Launchpad y SAP Generative AI Hub para entregar salidas estructuradas y acortar el tiempo de investigación para Problem Managers y equipos internos de SAP.",
+      "Recibí 5 reconocimientos internos de SAP en 2026 y la certificación SAP Certified Associate — Generative AI Developer por entrega de ingeniería GenAI en producción con equipos globales de Alemania y EE.UU.",
+      "Gané 1.er lugar general, Best Pitch y Best Popular Support en SAP Innoweeks 2026 (primer equipo mexicano en ganar, sprint de 14 personas en Monterrey vs. 5 equipos de Brasil) al construir ReflexIA para Tecmilenio — validado en $3.9M de ahorro anual y 3,750 horas devueltas a educadores (equivalentes a 518 becas estudiantiles al año).",
     ],
   },
   {
-    title: "Fundador e ingeniero de machine learning",
+    title: "Fundador y Desarrollador",
     org: "ARMATUS (armatus.app)",
     period: "may 2026 — Actualidad",
     location: "Monterrey, México",
     bullets: [
-      "Fundé y publiqué un coach de entrenamiento de iOS con IA generativa en producción: onboarding, generación de plan, tracking de sesión en vivo y progresión, bilingüe EN/ES.",
-      "Diseñé un protocolo cerrado de cinco etapas (calibrar, planear, adaptar, ejecutar, evolucionar) que regenera cada semana a partir de series registradas, PRs y fatiga acumulada, en lugar de servir una plantilla fija.",
-      "Construí una API de streaming que convierte el perfil del atleta y sus señales diarias (energía, sueño, tiempo) en un plan semanal dosificado, con la razón de cada ajuste.",
-      "Traté el cardio como carga real, para que el volumen de fuerza se ajuste solo cuando la recuperación baja; soy responsable de todo el producto, de la app móvil a la API.",
+      "Fundé, diseñé y lancé en solitario un coach de entrenamiento iOS bilingüe (EN/ES) con IA generativa en producción usando React Native (Expo), TypeScript, FastAPI, PostgreSQL (SQLAlchemy/Alembic), Railway y EAS con CI automatizado (pytest + tsc).",
+      "Diseñé un protocolo cerrado de cinco etapas (calibrar, planear, adaptar, ejecutar, evolucionar) con una API de streaming que convierte el perfil del atleta, series registradas, PRs, fatiga acumulada y señales diarias de readiness (energía, sueño, tiempo) en un plan semanal dosificado con justificación explícita.",
+      "Modelé las sesiones de resistencia como carga sistémica real para autoajustar el volumen de fuerza bajo un techo de recuperación, operando toda la superficie del producto de extremo a extremo.",
     ],
   },
   {
-    title: "Trainee de datos e IA",
+    title: "Data & AI Trainee",
     org: "Interius",
     period: "sep 2025 — dic 2025",
     location: "San Pedro Garza García, N.L., México",
     bullets: [
-      "Entregué MVPs de IA de punta a punta: definición del problema, ingeniería de features, entrenamiento, evaluación y despliegue.",
-      "Construí segmentación de contactos por engagement, geografía y actividad de canal, convirtiendo una lista plana en cohortes accionables para outreach personalizado.",
-      "Publiqué diagnósticos de carga y eficiencia como servicios Streamlit en contenedores, en Google Cloud Run, para que los equipos los consultaran por su cuenta.",
+      "Entregué MVPs de IA de punta a punta: definición del problema, ingeniería de features, entrenamiento, evaluación y despliegue en nube.",
+      "Construí segmentación multidimensional de contactos por engagement, geografía y actividad de canal para habilitar outreach personalizado.",
+      "Desplegué herramientas de diagnóstico de carga y eficiencia como servicios contenerizados en Docker + Streamlit sobre Google Cloud Run para autoservicio de stakeholders.",
     ],
   },
   {
@@ -57,74 +56,66 @@ const rolesEs: CvRole[] = [
     period: "nov 2024 — sep 2025",
     location: "Colchester, Reino Unido",
     bullets: [
-      "Construí un pipeline de reconocimiento de emoción de punta a punta a partir de PPG en 62 participantes, alcanzando Pearson r = 0.5975 y RMSE 0.154 para arousal continuo, por encima del r ≈ 0.40 reportado en trabajo comparable solo con PPG.",
-      "Construí más de 30 features de HRV en tiempo, frecuencia (Welch PSD) y Poincaré no lineal, con normalización de línea base por sujeto.",
-      "Validé bajo validación cruzada leave-one-participant-out con búsqueda anidada, comparando Random Forest, XGBoost y SVR para probar generalización a sujetos no vistos.",
+      "Construí un pipeline de ML de punta a punta para reconocimiento continuo de emociones a partir de señales PPG en 62 participantes, alcanzando Pearson r = 0.5975 y RMSE 0.154 en arousal continuo — superando el r ≈ 0.40 reportado en literatura comparable solo con PPG.",
+      "Diseñé más de 30 features de HRV en dominios de tiempo, frecuencia (Welch PSD) y Poincaré no lineal con filtrado Butterworth, extracción IBI y normalización por línea base por sujeto.",
+      "Validé generalización a sujetos no vistos mediante validación cruzada leave-one-participant-out (LOPO) con búsqueda anidada comparando Random Forest, XGBoost y SVR.",
     ],
   },
 ];
 
 const projectsEs: CvProject[] = [
   {
-    name: "ReflexIA — SAP Innoweeks 2026 (1.er lugar general)",
+    name: "ReflexIA — Flujo empresarial de aprobaciones con GenAI (1.er lugar, SAP Innoweeks 2026)",
     stack: cvProjects[0].stack,
     bullets: [
-      "Construí el núcleo de IA de un flujo de aprobación nativo de BTP para Tecmilenio en un sprint de cinco semanas contra cinco equipos de Brasil: microservicio Gen AI, herramientas MCP, GraphRAG en HANA Cloud y una UI de voz/chat estilo Joule.",
-      "Resultado validado por la universidad: $3.9M ahorrados al año, 3,750 horas devueltas a educadores, financiamiento equivalente a 518 becas al año. También Best Pitch y Best Popular Support.",
+      "Construí el núcleo de IA de un flujo de aprobaciones nativo en SAP BTP para Tecmilenio en un sprint de 5 semanas: microservicio GenAI con ElevenLabs (STT/TTS/voz a voz), servidor MCP, GraphRAG en SAP HANA Cloud y UI voz/chat estilo Joule en SAPUI5 TypeScript.",
+      "Reemplazó un stack de 14 años en 5+ plataformas con impacto validado por la universidad: $3.9M de ahorro anual, 3,750 horas devueltas a educadores y financiamiento equivalente a 518 becas/año; 1.er lugar general, Best Pitch y Best Popular Support.",
     ],
   },
   {
-    name: "Plataforma de mantenimiento predictivo — Remaining Useful Life",
+    name: "Engines Health Monitor — Plataforma de mantenimiento predictivo y agentes RUL",
     stack: cvProjects[1].stack,
     link: cvProjects[1].link,
     bullets: [
-      "Predije la vida útil restante de turbofán en NASA C-MAPSS a 16.74 ciclos de RMSE de test, 12.33 MAE y R² 0.825, con SHAP exponiendo el sensor que mueve cada predicción.",
-      "Lo serví vía FastAPI detrás de un dashboard de flota Streamlit, más una capa multi-agente LangGraph que responde preguntas en lenguaje natural y emite briefings en PDF.",
+      "Predije vida útil restante (RUL) en una flota de 100 motores turbofán en NASA C-MAPSS con RMSE 16.74 ciclos, MAE 12.33 y R² 0.825, exponiendo sensores críticos con SHAP.",
+      "Desplegué inferencia FastAPI y dashboard Streamlit en Google Cloud Run (Docker + MLflow), integrados con un pipeline multi-agente de 4 agentes en LangGraph y analista GPT-4o-mini que genera reportes PDF.",
     ],
   },
   {
-    name: "Asistente personal de investigación — Retrieval-Augmented Generation",
+    name: "Motor Performance Monitoring — Sistema IoT industrial (1.er lugar, Tec Expo Ingenierías)",
     stack: cvProjects[2].stack,
     link: cvProjects[2].link,
     bullets: [
-      "Construí pregunta-respuesta sobre documentos que parte, embede y recupera vía MultiQueryRetriever, anclando cada respuesta de GPT-4o en ChromaDB y devolviendo el fragmento fuente.",
-      "Indexé un corpus de 149 segmentos y eliminé respuestas sin fuente al hacer de la cita un requisito duro del contrato de respuesta.",
+      "Gané 1.er lugar en Tec Expo Ingenierías y reconocimiento de integración por Rockwell Automation al reingeniar mantenimiento preventivo en vivo para un motor trifásico Sumitomo (5 baselines de velocidad: 50%–100%) y una fresadora Haas Mini Mill.",
+      "Califiqué salud de máquina 0–100 con telemetría serial de vibración y temperatura y umbrales estadísticos adaptativos totalmente interpretables.",
     ],
   },
   {
-    name: "Clasificación de riesgo cardiovascular — ML clínico sin fugas",
+    name: "Personal Research Assistant — Pipeline RAG con citas obligatorias",
     stack: cvProjects[3].stack,
     link: cvProjects[3].link,
     bullets: [
-      "Clasifiqué enfermedad coronaria en 920 pacientes de cuatro sitios a 0.90 ROC-AUC de test, 87.3% recall y 0.85 F1, afinando el umbral por recall porque un caso perdido cuesta más que una falsa alarma.",
-      "Evité fugas ajustando el ColumnTransformer dentro de la validación cruzada, y expuse una brecha de transportabilidad vía validación Leave-One-Site-Out (AUC medio 0.79, peor sitio 0.70).",
+      "Construí Q&A sobre PDFs combinando chunking, embeddings de OpenAI, búsqueda vectorial en ChromaDB y LangChain MultiQueryRetriever para fundamentar respuestas de GPT-4o.",
+      "Indexé un corpus de 149 segmentos y eliminé respuestas sin fuente imponiendo citas obligatorias como regla estricta del contrato de respuesta.",
     ],
   },
   {
-    name: "COAZON — compañero de salud cardíaca (en desarrollo)",
+    name: "Cardiovascular Risk Classification — ML clínico sin fugas",
     stack: cvProjects[4].stack,
+    link: cvProjects[4].link,
     bullets: [
-      "Construyo una app bilingüe de cuidado cardíaco que convierte una receta en un plan vivo — recordatorios de medicación, registro guiado de presión con tendencias por zona clínica, un motor determinista de banderas rojas y un reporte PDF listo para el médico.",
-      "Acoté la capa de IA para que estructure y resuma, sin diagnosticar, recetar ni cambiar una dosis, y la hice pasar a modo completamente manual sin API key, para que la app no dependa de que el modelo esté disponible.",
-    ],
-  },
-  {
-    name: "Monitoreo de desempeño de motores — IoT industrial (1.er lugar, Tec Expo Ingenierías)",
-    stack: cvProjects[5].stack,
-    link: cvProjects[5].link,
-    bullets: [
-      "Gané primer lugar en Tec Expo Ingenierías al reingeniar un procedimiento de mantenimiento de planta existente en un sistema de monitoreo en vivo, perfilando un motor trifásico Sumitomo en cinco baselines de velocidad y un Haas Mini Mill a partir de trayectorias combinadas.",
-      "Califiqué la salud de la máquina de 0 a 100 con telemetría serial de vibración y temperatura y umbrales adaptativos por equipo. El diseño es de reglas, así que cada alarma remite a la estadística que la disparó. Rockwell Automation reconoció el trabajo de integración.",
+      "Clasifiqué enfermedad coronaria en 920 pacientes de cuatro sitios clínicos con 0.90 ROC-AUC de test, 87.3% recall y 0.85 F1, optimizando el umbral para minimizar falsos negativos.",
+      "Evité fugas de datos ajustando ColumnTransformer dentro de la validación cruzada y cuantifiqué la brecha entre sitios vía Leave-One-Site-Out (AUC medio 0.79, peor sitio 0.70).",
     ],
   },
 ];
 
 const skillsEs = [
   { label: "Lenguajes", items: cvSkills[0].items },
-  { label: "Machine Learning", items: cvSkills[1].items },
-  { label: "IA generativa y LLM", items: cvSkills[2].items },
-  { label: "MLOps y despliegue", items: cvSkills[3].items },
-  { label: "Datos, evaluación y dominio", items: cvSkills[4].items },
+  { label: "IA Generativa y LLMs", items: cvSkills[1].items },
+  { label: "Machine Learning y Eval", items: cvSkills[2].items },
+  { label: "MLOps, Cloud y Backend", items: cvSkills[3].items },
+  { label: "Robótica, Señales y Datos", items: cvSkills[4].items },
 ];
 
 const educationEs = [
@@ -133,59 +124,31 @@ const educationEs = [
     school: "University of Essex, Reino Unido",
     period: "09/2024 – 12/2025",
     notes: [
-      "Tesis: Analysis of Heart Rate Variability using PPG signals to detect and predict emotions through Machine Learning. Materias: Machine Learning; Intelligent Systems and Robotics; Data Science and Decision Making; Neural Networks; Natural Language Engineering.",
+      "Tesis: Analysis of Heart Rate Variability using PPG signals to detect and predict emotions through Machine Learning. Materias: Machine Learning; Intelligent Systems and Robotics; Neural Networks; Natural Language Engineering; Data Science and Decision Making.",
     ],
   },
   {
     degree: "Ingeniería en Mecatrónica",
     school: "Tecnológico de Monterrey, México",
     period: "07/2021 – 12/2025",
-    notes: ["Materias: sistemas de control, automatización industrial, diseño de robots, manufactura."],
-  },
-  {
-    degree: "Machine Learning Specialization",
-    school: "DeepLearning.AI & Stanford Online",
-    period: "sep 2024",
-    notes: [
-      "Aprendizaje supervisado, redes neuronales y ensembles, aprendizaje no supervisado, recommenders y reinforcement learning.",
-    ],
+    notes: ["Materias: sistemas de control, automatización industrial, diseño de robots, instrumentación y manufactura."],
   },
 ];
 
 const awardsEs = [
-  "SAP Certified Associate — SAP Generative AI Developer (2026)",
-  "SAP Innoweeks 2026 — 1.er lugar, equipo de SAP Labs Latin America (Monterrey); Best Pitch, Best Popular Support (primer equipo mexicano en ganar)",
-  "1.er lugar — Tec Expo Ingenierías, Tecnológico de Monterrey (2025)",
-  "Rockwell Automation Integration Recognition — Tec de Monterrey (2025)",
+  "SAP Certified Associate — Generative AI Developer (2026)",
+  "5 Reconocimientos Internos de SAP — entrega de ingeniería en Global Cloud Operations (2026)",
+  "SAP Innoweeks 2026 — 1.er lugar general, Best Pitch y Best Popular Support (primer equipo mexicano en ganar)",
+  "1.er lugar — Tec Expo Ingenierías, Tecnológico de Monterrey (2025) y reconocimiento de integración por Rockwell Automation (2025)",
 ];
 
 const certsEs: CvCertGroup[] = [
   {
-    group: "Profesional",
+    group: "Certificaciones",
     items: [
-      "SQL for Data Science with Python — IBM (2026)",
-      "Google Analytics Certification — Google (2025)",
-      "GA4 Data and Reports — Google (2025)",
-    ],
-  },
-  {
-    group: "Cursos",
-    items: [
-      "ML Web App with Streamlit and Python — Coursera (2025)",
-      "Breast Cancer Prediction Using ML — Coursera (2025)",
-      "Introduction to Generative AI — Google Cloud (2024)",
-      "AI For Everyone — DeepLearning.AI (2024)",
-      "Intro to Machine Learning — Kaggle (2024)",
-      "Python — Kaggle (2023)",
+      "Machine Learning Specialization — DeepLearning.AI & Stanford Online (2024)",
+      "Databases and SQL for Data Science with Python — IBM (2026)",
       "CS50x: Introduction to Computer Science — Harvard (2022)",
-      "2023 NanoLab — MIT / Tec-MIT (2023)",
-      "MATLAB Onramp — MathWorks (2022)",
-    ],
-  },
-  {
-    group: "Adicional",
-    items: [
-      "QPR Suicide Prevention Gatekeeper — Tec de Monterrey (2022)",
     ],
   },
 ];

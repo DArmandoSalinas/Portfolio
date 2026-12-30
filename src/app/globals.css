@@ -538,7 +538,8 @@ html[data-anim="on"] [data-reveal].is-in {
 
 @media print {
   @page {
-    margin: 6.5mm 8.5mm;
+    size: letter;
+    margin: 7.5mm 9.5mm;
   }
 
   :root {
@@ -614,11 +615,11 @@ html[data-anim="on"] [data-reveal].is-in {
   }
 
   article section {
-    margin-bottom: 3px !important;
+    margin-bottom: 6px !important;
   }
   article header {
     margin-bottom: 8px !important;
-    padding-bottom: 5px !important;
+    padding-bottom: 6px !important;
   }
   article h2 {
     margin-bottom: 4px !important;
@@ -630,17 +631,18 @@ html[data-anim="on"] [data-reveal].is-in {
   .print-page dd,
   .print-page dt,
   .print-page span,
+  .print-page a,
   .print-page code {
-    font-size: 8.15pt !important;
-    line-height: 1.2 !important;
+    font-size: 8.2pt !important;
+    line-height: 1.22 !important;
   }
   .print-page h1 {
-    font-size: 20pt !important;
+    font-size: 18pt !important;
   }
   .print-page h2 {
-    font-size: 8.6pt !important;
+    font-size: 8.5pt !important;
   }
   .print-page h3 {
-    font-size: 9.6pt !important;
+    font-size: 9.1pt !important;
   }
 }

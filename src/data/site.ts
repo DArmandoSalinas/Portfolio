@@ -19,7 +19,7 @@ export const site = {
   url: "https://www.diegoarmandosalinas.site",
   links: {
     github: "https://github.com/DArmandoSalinas",
-    linkedin: "https://www.linkedin.com/in/diego-armando-salinas-062599248/",
+    linkedin: "https://www.linkedin.com/in/diego-armando-salinas-062599248",
     armatus: "https://www.armatus.app/",
     armatusCoach: "https://armatus-web-coach.vercel.app",
   },
