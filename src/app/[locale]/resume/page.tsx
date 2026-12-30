@@ -128,9 +128,9 @@ export default async function ResumePage({
             <ContactLine
               items={[
                 { href: site.url, label: host(site.url) },
-                { href: site.links.linkedin, label: "linkedin.com/in/diego-armando-salinas-062599248" },
+                { href: "https://www.linkedin.com/in/diego-armando-salinas-062599248", label: "linkedin.com/in/diego-armando-salinas-062599248" },
                 { href: site.links.github, label: "github.com/DArmandoSalinas" },
-                { href: site.links.armatus, label: "armatus.app" },
+                { href: "https://armatus.app", label: "armatus.app" },
               ]}
             />
           </div>
@@ -145,7 +145,7 @@ export default async function ResumePage({
 
         <section className="mb-6">
           <Rule label={t.resumeSections.skills} />
-          <dl className="grid gap-1.5">
+          <dl className="grid gap-1.5 print:gap-0.5">
             {cv.skills.map((g) => (
               <div key={g.label} className="grid gap-0.5 sm:grid-cols-[10.5rem_1fr] sm:gap-3">
                 <dt className="text-[12px] font-bold text-ink print:text-black">
@@ -167,9 +167,9 @@ export default async function ResumePage({
 
         <section className="mb-6">
           <Rule label={t.resumeSections.experience} />
-          <ol className="grid gap-4">
+          <ol className="grid gap-4 print:gap-2">
             {cv.roles.map((r) => (
-              <li key={r.org}>
+              <li key={r.org} className="print:break-inside-avoid">
                 <div className="flex flex-wrap items-baseline justify-between gap-x-4">
                   <h3 className="text-[14.5px] font-bold tracking-[-0.015em] text-ink print:text-black">
                     {r.title}, {r.org}
@@ -181,7 +181,7 @@ export default async function ResumePage({
                 {r.location && (
                   <p className="text-[12px] text-muted print:text-black">{r.location}</p>
                 )}
-                <ul className="mt-1.5 grid gap-1">
+                <ul className="mt-1.5 grid gap-1 print:mt-1 print:gap-0.5">
                   {r.bullets.map((b) => (
                     <Bullet key={b}>{b}</Bullet>
                   ))}
@@ -191,23 +191,28 @@ export default async function ResumePage({
           </ol>
         </section>
 
-        <section className="mb-6">
+        <section className="mb-6 print:break-before-page">
           <Rule label={t.resumeSections.projects} />
-          <ol className="grid gap-3.5">
+          <ol className="grid gap-3.5 print:gap-2">
             {cv.projects.map((p) => (
-              <li key={p.name}>
+              <li key={p.name} className="print:break-inside-avoid">
                 <div className="flex flex-wrap items-baseline justify-between gap-x-4">
                   <h3 className="text-[14px] font-bold tracking-[-0.01em] text-ink print:text-black">
                     {p.name}
                   </h3>
                   {p.link && (
-                    <span className="text-[11.5px] text-muted print:text-black">
+                    <a
+                      href={`https://${p.link}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-[11.5px] text-muted hover:text-ink print:text-black"
+                    >
                       {p.link}
-                    </span>
+                    </a>
                   )}
                 </div>
                 <p className="text-[12px] italic text-muted print:text-black">{p.stack}</p>
-                <ul className="mt-1 grid gap-1">
+                <ul className="mt-1 grid gap-1 print:mt-0.5 print:gap-0.5">
                   {p.bullets.map((b) => (
                     <Bullet key={b}>{b}</Bullet>
                   ))}
@@ -221,7 +226,7 @@ export default async function ResumePage({
           <Rule label={t.resumeSections.education} />
           <ol className="grid gap-2.5">
             {cv.education.map((e) => (
-              <li key={e.degree}>
+              <li key={e.degree} className="print:break-inside-avoid">
                 <div className="flex flex-wrap items-baseline justify-between gap-x-4">
                   <h3 className="text-[14px] font-bold text-ink print:text-black">
                     {e.degree}
@@ -243,7 +248,7 @@ export default async function ResumePage({
 
         <section className="mb-6">
           <Rule label={t.resumeSections.awards} />
-          <ul className="grid gap-x-8 gap-y-0.5 sm:grid-cols-2 print:grid-cols-2 print:gap-y-0">
+          <ul className="grid gap-y-0.5 print:grid-cols-1 print:gap-y-0.5">
             {cv.awards.map((award) => (
               <li
                 key={award}
@@ -260,10 +265,12 @@ export default async function ResumePage({
           <div className="grid gap-3 print:gap-1">
             {cv.certs.map((g) => (
               <div key={g.group}>
-                <p className="mb-1 text-[11.5px] font-bold uppercase tracking-[0.12em] text-ink print:hidden">
-                  {g.group}
-                </p>
-                <ul className="grid gap-x-8 gap-y-0.5 sm:grid-cols-2 print:grid-cols-2 print:gap-y-0">
+                {cv.certs.length > 1 && (
+                  <p className="mb-1 text-[11.5px] font-bold uppercase tracking-[0.12em] text-ink print:hidden">
+                    {g.group}
+                  </p>
+                )}
+                <ul className="grid gap-y-0.5 print:grid-cols-1 print:gap-y-0.5">
                   {g.items.map((c) => (
                     <li
                       key={c}

@@ -94,58 +94,53 @@ export function Credentials({
   const closeShown = useCallback(() => setShown(null), []);
   const have = useMemo(() => new Set(available), [available]);
 
-  const educationHeadlines = useMemo<Headline[]>(() => {
-    return education.map((item, i) => {
-      const distinction = item.distinction ? ` · ${item.distinction}` : "";
-      return {
-        id: EDUCATION_IDS[i] ?? item.degree,
-        title: item.degree,
-        issuer: item.school,
-        meta: `${item.period}${distinction}`,
-        note: item.detail,
-        image: item.certificate,
-        alt: item.certificateAlt ?? item.degree,
-        ratio: i < 2 ? "aspect-[4/5]" : "aspect-[4/3]",
-      };
-    });
-  }, [education]);
+  const educationHeadlines: Headline[] = education.map((item, i) => {
+    const distinction = item.distinction ? ` · ${item.distinction}` : "";
+    return {
+      id: EDUCATION_IDS[i] ?? item.degree,
+      title: item.degree,
+      issuer: item.school,
+      meta: `${item.period}${distinction}`,
+      note: item.detail,
+      image: item.certificate,
+      alt: item.certificateAlt ?? item.degree,
+      ratio: i < 2 ? "aspect-[4/5]" : "aspect-[4/3]",
+    };
+  });
 
-  const awardHeadlines = useMemo<Headline[]>(() => {
-    const flat = certifications.flatMap((g) => g.items);
-    const sap = flat.find((c) => c.id === "sap-genai");
-    const innoweeks = flat.find((c) => c.id === "innoweeks");
-    const rockwell = flat.find((c) => c.id === "rockwell");
-
-    return [
-      {
-        id: "sap",
-        title: sap?.title ?? "SAP Certified Associate — SAP Generative AI Developer",
-        issuer: sap?.issuer ?? "SAP",
-        meta: sap?.year ?? "2026",
-        note: sap?.takeaway ?? "",
-        image: sap?.image,
-        alt: "SAP Generative AI Developer certificate",
-      },
-      {
-        id: "innoweeks",
-        title: innoweeks?.title ?? "SAP Innoweeks 2026 — 1st Place Overall",
-        issuer: innoweeks?.issuer ?? "SAP Labs Latin America (Monterrey)",
-        meta: innoweeks?.year ?? "Aug 2026",
-        note: innoweeks?.takeaway ?? "",
-        image: innoweeks?.image,
-        alt: "SAP Innoweeks 2026 awards — Winner, Best Pitch, Best Popular Support",
-      },
-      {
-        id: "rockwell",
-        title: rockwell?.title ?? "Rockwell Automation — Integration Project Recognition",
-        issuer: rockwell?.issuer ?? "Rockwell Automation",
-        meta: rockwell?.year ?? "Dec 2025",
-        note: rockwell?.takeaway ?? "",
-        image: rockwell?.image,
-        alt: "Rockwell Automation recognition certificate",
-      },
-    ];
-  }, [certifications]);
+  const flatCerts = certifications.flatMap((g) => g.items);
+  const sap = flatCerts.find((c) => c.id === "sap-genai");
+  const innoweeks = flatCerts.find((c) => c.id === "innoweeks");
+  const rockwell = flatCerts.find((c) => c.id === "rockwell");
+  const awardHeadlines: Headline[] = [
+    {
+      id: "sap",
+      title: sap?.title ?? "SAP Certified Associate — SAP Generative AI Developer",
+      issuer: sap?.issuer ?? "SAP",
+      meta: sap?.year ?? "2026",
+      note: sap?.takeaway ?? "",
+      image: sap?.image,
+      alt: "SAP Generative AI Developer certificate",
+    },
+    {
+      id: "innoweeks",
+      title: innoweeks?.title ?? "SAP Innoweeks 2026 — 1st Place Overall",
+      issuer: innoweeks?.issuer ?? "SAP Labs Latin America (Monterrey)",
+      meta: innoweeks?.year ?? "Aug 2026",
+      note: innoweeks?.takeaway ?? "",
+      image: innoweeks?.image,
+      alt: "SAP Innoweeks 2026 awards — Winner, Best Pitch, Best Popular Support",
+    },
+    {
+      id: "rockwell",
+      title: rockwell?.title ?? "Rockwell Automation — Integration Project Recognition",
+      issuer: rockwell?.issuer ?? "Rockwell Automation",
+      meta: rockwell?.year ?? "Dec 2025",
+      note: rockwell?.takeaway ?? "",
+      image: rockwell?.image,
+      alt: "Rockwell Automation recognition certificate",
+    },
+  ];
 
   const headlineIds = new Set<string>(AWARD_HEADLINE_IDS);
   const archive = certifications
