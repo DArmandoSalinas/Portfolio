@@ -8,7 +8,7 @@ export const site = {
    * Two beats: what ships, then the path that made it possible.
    */
   bio: [
-    "I build AI systems end to end: LLMs, AI agents, and machine-learning models, plus the API, the interface, and the cloud they run on.",
+    "I build AI systems end to end: LLMs, AI agents, and machine-learning models, plus the APIs, MCP servers, interfaces, and cloud they run on.",
     "I studied mechatronics at Tecnológico de Monterrey and an MSc in Artificial Intelligence with Distinction at Essex. I work on Generative AI at SAP — 1st place at Innoweeks 2026 — and I founded ARMATUS, a training coach on iOS.",
   ],
   location: "Monterrey, MX",
