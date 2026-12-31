@@ -349,6 +349,7 @@ a.lang-on {
   }
 
   .device-phone {
+    position: relative;
     aspect-ratio: 9 / 19.4;
     border-radius: 26px;
     box-shadow:
@@ -358,6 +359,7 @@ a.lang-on {
   }
 
   .device-doc {
+    position: relative;
     aspect-ratio: 3 / 4;
     border-radius: 12px;
     box-shadow:
@@ -367,6 +369,7 @@ a.lang-on {
   }
 
   .device-wide {
+    position: relative;
     aspect-ratio: 16 / 10;
     border-radius: 12px;
     box-shadow:

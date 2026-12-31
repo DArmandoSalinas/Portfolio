@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import { useI18n } from "@/i18n/context";
 
 type Props = {
@@ -41,7 +42,7 @@ export function CertImage({
   const filename = src.replace(/^\//, "");
 
   const pad = compact ? "p-1.5" : "p-2";
-  const mat = `flex items-center justify-center overflow-hidden rounded-[var(--r-sm)] bg-sunk ${pad} ${ratio} ${className}`;
+  const mat = `relative flex items-center justify-center overflow-hidden rounded-[var(--r-sm)] bg-sunk ${pad} ${ratio} ${className}`;
 
   if (!exists || failed) {
     return (
@@ -61,7 +62,6 @@ export function CertImage({
               strokeLinejoin="round"
             />
           </svg>
-          {/* a thumbnail has no room for a caption — the glyph says "on file" */}
           {compact ? null : isDev ? (
             <code className="text-[11px] break-all text-muted">public/{filename}</code>
           ) : (
@@ -73,14 +73,14 @@ export function CertImage({
   }
 
   const img = (
-    // eslint-disable-next-line @next/next/no-img-element
-    <img
+    <Image
       src={src}
       alt={alt}
-      loading={compact ? "lazy" : "eager"}
-      decoding="async"
+      fill
+      sizes={compact ? "9rem" : "(max-width: 767px) 90vw, 28rem"}
+      loading="lazy"
       onError={() => setFailed(true)}
-      className="h-full w-full object-contain object-center shadow-[0_2px_14px_rgba(20,26,34,0.14)]"
+      className="object-contain object-center p-2 shadow-[0_2px_14px_rgba(20,26,34,0.14)]"
     />
   );
 

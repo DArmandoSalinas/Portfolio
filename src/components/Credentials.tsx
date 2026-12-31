@@ -86,6 +86,7 @@ export function Credentials({
     certifications,
     certCount,
     education,
+    coursework,
     site: siteCopy,
   } = getContent(locale);
   const [shown, setShown] = useState<Shown | null>(null);
@@ -240,6 +241,28 @@ export function Credentials({
               </div>
             ))}
             </div>
+          </Disclosure>
+        </div>
+
+        <div className="mt-8">
+          <Disclosure label={t.courseworkSkills} title={t.courseworkLead}>
+            <dl className="grid gap-6 md:grid-cols-2">
+              {coursework.map((group) => (
+                <div key={group.label}>
+                  <dt className="text-[14px] font-medium text-ink">{group.label}</dt>
+                  <dd className="mt-2 flex flex-wrap gap-2">
+                    {group.items.map((item) => (
+                      <span
+                        key={item}
+                        className="rounded-full border border-line bg-plate px-3 py-1.5 text-[13px] text-body"
+                      >
+                        {item}
+                      </span>
+                    ))}
+                  </dd>
+                </div>
+              ))}
+            </dl>
           </Disclosure>
         </div>
       </div>

@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useId, useRef, useState } from "react";
+import Image from "next/image";
 import { Lightbox } from "./Lightbox";
 import { ArrowLeft, ArrowRight, ChevronDown } from "./Icons";
 import type { GalleryShot, Project } from "@/data/projects";
@@ -98,13 +99,19 @@ function ShotTile({
     shot.href ? "cursor-pointer" : "cursor-zoom-in"
   }`;
   const img = (
-    // eslint-disable-next-line @next/next/no-img-element
-    <img
+    <Image
       src={shot.src}
       alt={shot.alt}
-      loading={size === "hero" || eager ? "eager" : "lazy"}
-      decoding="async"
-      className={`block h-full w-full ${
+      fill
+      sizes={
+        frame === "phone"
+          ? "7rem"
+          : frame === "doc"
+            ? "10rem"
+            : "(max-width: 767px) 70vw, 15rem"
+      }
+      loading={eager ? "eager" : "lazy"}
+      className={`object-center ${
         frame === "phone" ? "object-cover object-top" : "object-contain"
       }`}
     />
@@ -251,12 +258,14 @@ export function ProjectMedia({
                 className={`${shotWidth("phone", "hero")} pointer-events-none absolute top-3 left-7 rotate-6 opacity-40 motion-reduce:rotate-0`}
                 aria-hidden
               >
-                <div className={`${shotBox("phone")} overflow-hidden`}>
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
+                <div className={`${shotBox("phone")} relative overflow-hidden`}>
+                  <Image
                     src={peek.src}
                     alt=""
-                    className="block h-full w-full object-cover object-top"
+                    fill
+                    sizes="7rem"
+                    loading="lazy"
+                    className="object-cover object-top"
                   />
                 </div>
               </div>

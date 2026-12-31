@@ -45,3 +45,41 @@ export const stack: StackGroup[] = [
     ],
   },
 ];
+
+/**
+ * Skills named in completed coursework. Grouped for scanning.
+ * Not a certificate list.
+ */
+export const courseworkSkills: StackGroup[] = [
+  {
+    label: "Machine learning & deep learning",
+    items: [
+      "Supervised learning",
+      "Unsupervised learning",
+      "Neural network architecture",
+      "Feature engineering",
+      "Model tuning and evaluation",
+      "Model interpretation",
+    ],
+  },
+  {
+    label: "Generative AI & LLMs",
+    items: ["Generative AI development", "Responsible AI", "AI governance"],
+  },
+  {
+    label: "Data & SQL",
+    items: [
+      "SQL",
+      "Data wrangling",
+      "Data modeling",
+      "ETL pipelines",
+      "Exploratory data analysis",
+      "Statistical modeling",
+      "Forecasting",
+    ],
+  },
+  {
+    label: "Cloud & MLOps",
+    items: ["Cloud operations", "API integration", "Machine learning lifecycle"],
+  },
+];

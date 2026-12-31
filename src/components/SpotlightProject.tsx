@@ -46,9 +46,9 @@ export function SpotlightProject({
           {metrics.length > 0 && (
             <dl className="strip mt-6 grid grid-cols-2 gap-x-6 gap-y-4 px-5 py-4 sm:flex sm:gap-x-10">
               {metrics.map((m) => (
-                <div key={m.label}>
-                  <dd className="num text-[1.35rem] leading-none">{m.value}</dd>
+                <div key={m.label} className="flex flex-col-reverse">
                   <dt className="mt-1.5 text-[12px] text-muted">{m.label}</dt>
+                  <dd className="num text-[1.35rem] leading-none">{m.value}</dd>
                 </div>
               ))}
             </dl>

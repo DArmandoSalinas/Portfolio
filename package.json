@@ -11,7 +11,6 @@
     "shots": "bash scripts/shots.sh"
   },
   "dependencies": {
-    "framer-motion": "^13.1.0",
     "next": "16.3.1",
     "react": "19.2.8",
     "react-dom": "19.2.8"
@@ -26,5 +25,5 @@
     "tailwindcss": "^4",
     "typescript": "^5"
   },
-  "description": "Portfolio for Diego Armando Salinas Lugo \u2014 Machine Learning & Artificial Intelligence Engineer."
+  "description": "Portfolio for Diego Armando Salinas Lugo — Machine Learning & Artificial Intelligence Engineer."
 }
