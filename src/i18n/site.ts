@@ -12,8 +12,8 @@ export const siteCopy: Record<Locale, SiteCopy> = {
   en: {
     role: "Machine Learning & Artificial Intelligence Engineer",
     bio: [
-      "I build AI-powered incident root cause analysis platforms on SAP BTP for Problem Managers and internal SAP teams.",
-      "Multi-source data extraction, preprocessing, LLMs, and AI agents — with an MSc in Artificial Intelligence (Distinction, University of Essex), Mechatronics Engineering from Tecnológico de Monterrey, 1st place at SAP Innoweeks 2026, and ARMATUS, a production iOS AI training coach I founded.",
+      "I build LLM and agent systems for incident root-cause analysis at SAP.",
+      "MSc Artificial Intelligence with Distinction, University of Essex; B.Sc. Mechatronics Engineering, Tecnológico de Monterrey; 1st place at SAP Innoweeks 2026; Founder & Developer of ARMATUS, a production iOS AI training coach.",
     ],
     workAuth: "Open to US roles and project work — TN visa eligible",
     languages: [
@@ -31,8 +31,8 @@ export const siteCopy: Record<Locale, SiteCopy> = {
   es: {
     role: "Machine Learning & Artificial Intelligence Engineer",
     bio: [
-      "Construyo plataformas de análisis de causa raíz de incidentes impulsadas por IA sobre SAP BTP para Problem Managers y equipos internos de SAP.",
-      "Extracción de datos de varias fuentes, preprocesamiento, LLMs y agentes de IA — con un MSc in Artificial Intelligence (Distinction, University of Essex), Ingeniería en Mecatrónica del Tecnológico de Monterrey, 1.er lugar en SAP Innoweeks 2026 y ARMATUS, un coach de entrenamiento con IA en iOS en producción que fundé.",
+      "Construyo sistemas de LLMs y agentes para el análisis de causa raíz de incidentes en SAP.",
+      "MSc Artificial Intelligence con Distinction, University of Essex; Ingeniería en Mecatrónica, Tecnológico de Monterrey; 1.er lugar en SAP Innoweeks 2026; Fundador y Desarrollador de ARMATUS, un coach de entrenamiento con IA en iOS en producción.",
     ],
     workAuth: "Abierto a roles en EE. UU. y a proyectos — elegible a visa TN",
     languages: [

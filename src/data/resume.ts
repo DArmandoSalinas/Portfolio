@@ -31,7 +31,7 @@ export const cvRoles: CvRole[] = [
     bullets: [
       "Build and operate AI-powered incident Root Cause Analysis (RCA) platforms on SAP BTP, extracting multi-source enterprise incident data and preprocessing it with LLMs and AI agents on SAP Business AI, SAP AI Core, SAP AI Launchpad, and SAP Generative AI Hub to deliver structured root-cause outputs and shorten investigation time for Problem Managers and internal SAP teams.",
       "Earned 5 SAP internal recognition awards in 2026 and the SAP Certified Associate — Generative AI Developer credential for production GenAI engineering delivery across cross-border Germany and US operations teams.",
-      "Won 1st place overall, Best Pitch, and Best Popular Support at SAP Innoweeks 2026 (first Mexican winning team, 14-person Monterrey sprint vs. 5 Brazilian teams) by co-building ReflexIA for Tecmilenio — validated at $3.9M annual savings and 3,750 educator hours returned (equivalent to 518 student scholarships/year).",
+      "Won 1st place overall, Best Pitch, and Best Popular Support at SAP Innoweeks 2026 (first Mexican winning team, 14-person team vs. 5 Brazilian teams). Co-built the ReflexIA AI core with that team: ElevenLabs voice microservice, MCP tool server, GraphRAG over SAP HANA Cloud, and SAPUI5 voice/chat UI. University-validated estimate of $3.9M annual savings and 3,750 educator hours.",
     ],
   },
   {
@@ -57,12 +57,12 @@ export const cvRoles: CvRole[] = [
     ],
   },
   {
-    title: "AI Researcher",
+    title: "Graduate Researcher (MSc thesis)",
     org: "University of Essex",
     period: "Nov 2024 — Sep 2025",
     location: "Colchester, United Kingdom",
     bullets: [
-      "Built an end-to-end continuous emotion-recognition ML pipeline from raw PPG signals across 62 participants, achieving Pearson r = 0.5975 and RMSE 0.154 for continuous arousal — outperforming the r ≈ 0.40 reported in comparable PPG-only literature.",
+      "Built an end-to-end continuous emotion-recognition ML pipeline from raw PPG signals across 62 participants, achieving Pearson r = 0.5975 and RMSE 0.154 for continuous arousal.",
       "Engineered 30+ HRV features across time, frequency (Welch PSD), and non-linear Poincaré domains using Butterworth filtering, IBI extraction, and per-subject baseline normalization.",
       "Validated unseen-subject generalization under leave-one-participant-out (LOPO) cross-validation with nested hyperparameter search across Random Forest, XGBoost, and Support Vector Regression (SVR).",
     ],
@@ -81,17 +81,17 @@ export const cvProjects: CvProject[] = [
     name: "ReflexIA — Enterprise GenAI Approval Workflow (1st Place, SAP Innoweeks 2026)",
     stack: "SAP BTP, SAP HANA Cloud, GraphRAG, Model Context Protocol (MCP), ElevenLabs, FastAPI, Redis, SAPUI5, TypeScript",
     bullets: [
-      "Built the AI core of a BTP-native budget-approval workflow for Tecmilenio in a 5-week sprint: ElevenLabs STT/TTS/voice-to-voice Gen AI microservice, MCP tool server, GraphRAG over SAP HANA Cloud, and a Joule-style SAPUI5 TypeScript voice/chat UI.",
-      "Replaced a 14-year-old 5+ platform approval stack with university-validated outcomes: $3.9M annual savings, 3,750 educator hours returned, and funding equivalent to 518 student scholarships/year; won 1st Place Overall, Best Pitch, and Best Popular Support.",
+      "Co-built the AI core with a 14-person team: ElevenLabs voice microservice, MCP tool server, GraphRAG over SAP HANA Cloud, and a SAPUI5 voice/chat UI.",
+      "University-validated estimate of $3.9M annual savings and 3,750 educator hours; won 1st Place Overall, Best Pitch, and Best Popular Support.",
     ],
   },
   {
-    name: "Engines Health Monitor — Predictive Maintenance & Multi-Agent RUL Platform",
+    name: "Engines Health Monitor — Predictive Maintenance & Four-Stage LangGraph RUL Platform",
     stack: "Python, XGBoost, SHAP, FastAPI, LangGraph, OpenAI GPT-4o-mini, Streamlit, MLflow, Docker, Google Cloud Run",
     link: "github.com/DArmandoSalinas/predictive-maintenance-rul",
     bullets: [
       "Predicted Remaining Useful Life (RUL) across a 100-engine turbofan fleet on NASA C-MAPSS at 16.74-cycle test RMSE, 12.33 MAE, and 0.825 R², exposing per-sensor failure drivers with SHAP explainability.",
-      "Deployed a FastAPI inference service and Streamlit fleet dashboard on Google Cloud Run (Docker + MLflow), paired with a 4-agent LangGraph diagnostic pipeline and GPT-4o-mini tool-calling analyst emitting downloadable PDF maintenance briefings.",
+      "Deployed a FastAPI inference service and Streamlit fleet dashboard on Google Cloud Run (Docker + MLflow), paired with a four-stage LangGraph workflow and GPT-4o-mini tool-calling analyst emitting downloadable PDF maintenance briefings.",
     ],
   },
   {
@@ -104,12 +104,12 @@ export const cvProjects: CvProject[] = [
     ],
   },
   {
-    name: "Personal Research Assistant — Citation-Enforced RAG Pipeline",
+    name: "Personal Research Assistant — RAG Pipeline",
     stack: "Python, FastAPI, LangChain, ChromaDB, OpenAI GPT-4o, text-embedding-3-small, Streamlit, PyPDF",
     link: "github.com/DArmandoSalinas/RAG",
     bullets: [
-      "Engineered a PDF document Q&A pipeline combining chunking, OpenAI embeddings, ChromaDB vector search, and LangChain MultiQueryRetriever to ground GPT-4o answers in retrieved evidence.",
-      "Indexed a 149-segment corpus and eliminated unsourced responses by enforcing mandatory source-snippet citations as a hard response-contract guardrail.",
+      "Engineered a PDF document Q&A pipeline with 1000-character chunks, OpenAI embeddings, ChromaDB vector search, and multi-query retrieval, showing retrieved passages beside each answer.",
+      "Indexed a 149-segment corpus from the HRV thesis and returns the retrieved passages with each GPT-4o answer.",
     ],
   },
   {
@@ -117,8 +117,8 @@ export const cvProjects: CvProject[] = [
     stack: "Python, scikit-learn, HistGradientBoosting, ColumnTransformer, SHAP, LIME",
     link: "github.com/DArmandoSalinas/HeartDisease-Predictor",
     bullets: [
-      "Classified coronary artery disease across 920 patients from four clinical sites at 0.90 test ROC-AUC, 87.3% recall, and 0.85 F1, tuning the decision threshold for recall to minimize missed diagnoses.",
-      "Prevented data leakage by fitting ColumnTransformer strictly inside cross-validation and quantified cross-site transportability gaps via Leave-One-Site-Out (LOSO) validation (mean AUC 0.79, worst site 0.70).",
+      "Built a leak-free classifier on 920 patients, reaching 0.90 test ROC-AUC, 87% recall, and 0.85 F1.",
+      "Measured leave-one-site-out mean AUC 0.79 and worst site 0.70.",
     ],
   },
 ];

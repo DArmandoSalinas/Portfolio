@@ -25,7 +25,7 @@ const rolesEs: CvRole[] = [
     bullets: [
       "Construyo y opero plataformas de análisis de causa raíz (RCA) de incidentes con IA sobre SAP BTP, extrayendo datos empresariales multifuente y preprocesándolos con LLMs y agentes de IA en SAP Business AI, SAP AI Core, SAP AI Launchpad y SAP Generative AI Hub para entregar salidas estructuradas y acortar el tiempo de investigación para Problem Managers y equipos internos de SAP.",
       "Recibí 5 reconocimientos internos de SAP en 2026 y la certificación SAP Certified Associate — Generative AI Developer por entrega de ingeniería GenAI en producción con equipos globales de Alemania y EE.UU.",
-      "Gané 1.er lugar general, Best Pitch y Best Popular Support en SAP Innoweeks 2026 (primer equipo mexicano en ganar, sprint de 14 personas en Monterrey vs. 5 equipos de Brasil) al construir ReflexIA para Tecmilenio — validado en $3.9M de ahorro anual y 3,750 horas devueltas a educadores (equivalentes a 518 becas estudiantiles al año).",
+      "Gané 1.er lugar general, Best Pitch y Best Popular Support en SAP Innoweeks 2026 (primer equipo mexicano en ganar, equipo de 14 personas vs. 5 equipos de Brasil). Co-construí el núcleo de IA de ReflexIA con ese equipo: microservicio de voz ElevenLabs, servidor de herramientas MCP, GraphRAG sobre SAP HANA Cloud y UI de voz/chat en SAPUI5. Estimación validada por la universidad: $3.9M de ahorro anual y 3,750 horas de educadores.",
     ],
   },
   {
@@ -51,12 +51,12 @@ const rolesEs: CvRole[] = [
     ],
   },
   {
-    title: "Investigador de IA",
+    title: "Graduate Researcher (MSc thesis)",
     org: "University of Essex",
     period: "nov 2024 — sep 2025",
     location: "Colchester, Reino Unido",
     bullets: [
-      "Construí un pipeline de ML de punta a punta para reconocimiento continuo de emociones a partir de señales PPG en 62 participantes, alcanzando Pearson r = 0.5975 y RMSE 0.154 en arousal continuo — superando el r ≈ 0.40 reportado en literatura comparable solo con PPG.",
+      "Construí un pipeline de ML de punta a punta para reconocimiento continuo de emociones a partir de señales PPG en 62 participantes, alcanzando Pearson r = 0.5975 y RMSE 0.154 en arousal continuo.",
       "Diseñé más de 30 features de HRV en dominios de tiempo, frecuencia (Welch PSD) y Poincaré no lineal con filtrado Butterworth, extracción IBI y normalización por línea base por sujeto.",
       "Validé generalización a sujetos no vistos mediante validación cruzada leave-one-participant-out (LOPO) con búsqueda anidada comparando Random Forest, XGBoost y SVR.",
     ],
@@ -68,8 +68,8 @@ const projectsEs: CvProject[] = [
     name: "ReflexIA — Flujo empresarial de aprobaciones con GenAI (1.er lugar, SAP Innoweeks 2026)",
     stack: cvProjects[0].stack,
     bullets: [
-      "Construí el núcleo de IA de un flujo de aprobaciones nativo en SAP BTP para Tecmilenio en un sprint de 5 semanas: microservicio GenAI con ElevenLabs (STT/TTS/voz a voz), servidor MCP, GraphRAG en SAP HANA Cloud y UI voz/chat estilo Joule en SAPUI5 TypeScript.",
-      "Reemplazó un stack de 14 años en 5+ plataformas con impacto validado por la universidad: $3.9M de ahorro anual, 3,750 horas devueltas a educadores y financiamiento equivalente a 518 becas/año; 1.er lugar general, Best Pitch y Best Popular Support.",
+      "Co-construí el núcleo de IA con un equipo de 14 personas: microservicio de voz ElevenLabs, servidor de herramientas MCP, GraphRAG sobre SAP HANA Cloud y UI de voz/chat en SAPUI5.",
+      "Estimación validada por la universidad: $3.9M de ahorro anual y 3,750 horas de educadores; 1.er lugar general, Best Pitch y Best Popular Support.",
     ],
   },
   {
@@ -78,7 +78,7 @@ const projectsEs: CvProject[] = [
     link: cvProjects[1].link,
     bullets: [
       "Predije vida útil restante (RUL) en una flota de 100 motores turbofán en NASA C-MAPSS con RMSE 16.74 ciclos, MAE 12.33 y R² 0.825, exponiendo sensores críticos con SHAP.",
-      "Desplegué inferencia FastAPI y dashboard Streamlit en Google Cloud Run (Docker + MLflow), integrados con un pipeline multi-agente de 4 agentes en LangGraph y analista GPT-4o-mini que genera reportes PDF.",
+      "Desplegué inferencia FastAPI y dashboard Streamlit en Google Cloud Run (Docker + MLflow), integrados con un flujo LangGraph de cuatro etapas y analista GPT-4o-mini que genera reportes PDF.",
     ],
   },
   {
@@ -91,12 +91,12 @@ const projectsEs: CvProject[] = [
     ],
   },
   {
-    name: "Personal Research Assistant — Pipeline RAG con citas obligatorias",
+    name: "Personal Research Assistant — Pipeline RAG",
     stack: cvProjects[3].stack,
     link: cvProjects[3].link,
     bullets: [
-      "Construí Q&A sobre PDFs combinando chunking, embeddings de OpenAI, búsqueda vectorial en ChromaDB y LangChain MultiQueryRetriever para fundamentar respuestas de GPT-4o.",
-      "Indexé un corpus de 149 segmentos y eliminé respuestas sin fuente imponiendo citas obligatorias como regla estricta del contrato de respuesta.",
+      "Construí Q&A sobre PDFs con chunks de 1000 caracteres, embeddings de OpenAI, búsqueda vectorial en ChromaDB y multi-query retrieval, mostrando los pasajes recuperados junto a cada respuesta.",
+      "Indexé un corpus de 149 segmentos de la tesis de HRV y muestro los pasajes recuperados con cada respuesta de GPT-4o.",
     ],
   },
   {
@@ -104,8 +104,8 @@ const projectsEs: CvProject[] = [
     stack: cvProjects[4].stack,
     link: cvProjects[4].link,
     bullets: [
-      "Clasifiqué enfermedad coronaria en 920 pacientes de cuatro sitios clínicos con 0.90 ROC-AUC de test, 87.3% recall y 0.85 F1, optimizando el umbral para minimizar falsos negativos.",
-      "Evité fugas de datos ajustando ColumnTransformer dentro de la validación cruzada y cuantifiqué la brecha entre sitios vía Leave-One-Site-Out (AUC medio 0.79, peor sitio 0.70).",
+      "Construí un clasificador sin fugas sobre 920 pacientes, con 0.90 ROC-AUC de test, 87% recall y 0.85 F1.",
+      "Medí leave-one-site-out: AUC medio 0.79 y peor sitio 0.70.",
     ],
   },
 ];

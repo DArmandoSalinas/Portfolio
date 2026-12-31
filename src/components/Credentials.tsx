@@ -8,7 +8,6 @@ import { Lightbox } from "./Lightbox";
 import { Disclosure } from "./Disclosure";
 import { ArrowUpRight } from "./Icons";
 import { type Cert } from "@/data/certifications";
-import { courseraTrackCount } from "@/data/stack";
 import { getContent } from "@/i18n/content";
 import { getUi } from "@/i18n/ui";
 import type { Locale } from "@/i18n/config";
@@ -87,7 +86,6 @@ export function Credentials({
     certifications,
     certCount,
     education,
-    coursera,
     site: siteCopy,
   } = getContent(locale);
   const [shown, setShown] = useState<Shown | null>(null);
@@ -239,25 +237,8 @@ export function Credentials({
                       </li>
                     ))}
                   </ul>
-                </div>
-              ))}
-
-              <div>
-                <p className="label border-b border-line pb-2.5">{t.courseraTracks}</p>
-                <p className="mt-4 max-w-[62ch] text-[14.5px] leading-[1.6] text-muted text-pretty">
-                  {t.courseraBlurb(courseraTrackCount, coursera.length)}
-                </p>
-                <dl className="mt-6 grid gap-x-12 gap-y-6 md:grid-cols-2">
-                  {coursera.map((g) => (
-                    <div key={g.label}>
-                      <dt className="text-[14px] font-medium text-ink">{g.label}</dt>
-                      <dd className="keys mt-1.5 text-[12.5px]">
-                        {g.items.join("  ·  ")}
-                      </dd>
-                    </div>
-                  ))}
-                </dl>
               </div>
+            ))}
             </div>
           </Disclosure>
         </div>

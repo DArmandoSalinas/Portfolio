@@ -66,18 +66,18 @@ export const projects: Project[] = [
   {
     id: "innoweeks",
     brief:
-      "Five-week Innoweeks sprint in Monterrey against five Brazilian teams. A BTP-native AI workflow for Tecmilenio. I owned part of the AI core: the Gen AI microservice, an MCP tool server, GraphRAG on HANA Cloud, and a Joule-style voice and chat UI in SAPUI5.",
+      "Five-week Innoweeks sprint with a 14-person team. Diego co-built the AI core (ElevenLabs voice microservice, MCP tool server, GraphRAG over SAP HANA Cloud, SAPUI5 voice/chat UI). University-validated estimate of $3.9M annual savings and 3,750 educator hours.",
     title: "ReflexIA — SAP Innoweeks",
     hook: "1st place overall. First Mexican team to win Innoweeks.",
     problem:
-      "Tecmilenio's budget approvals lived in a 14-year-old stack across 5+ disconnected platforms. Flagged requests took more than five business days. The university put the drag at $3.9M a year, held together by the people forced to use it every day.",
-    body: "SAP Innoweeks 2026, 12th edition — a five-week sprint in Monterrey against five teams from Brazil. Fourteen people built ReflexIA, an SAP BTP-native AI workflow that replaced that approval chain with one intelligent path. I was responsible for part of the AI core: the Gen AI microservice from scratch (speech-to-text, TTS, and voice-to-voice via ElevenLabs), a Model Context Protocol server exposing those tools as agent-callable actions, and GraphRAG on SAP HANA Cloud so the model could query organizational policies and approval chains in context. I also built the voice and chat UI in SAPUI5 TypeScript, Joule-style. Tecmilenio validated the impact: $3.9M saved annually, 3,750 hours returned to educators, enough to fund 518 student scholarships a year. 1st place overall, Best Pitch, Best Popular Support — the first time a Mexican team has won.",
+      "Tecmilenio needed a clearer budget-approval workflow. Flagged requests took more than five business days.",
+    body: "SAP Innoweeks 2026, 12th edition — a five-week sprint in Monterrey against five teams from Brazil. Diego co-built the AI core with a 14-person team: ElevenLabs voice microservice, MCP tool server, GraphRAG over SAP HANA Cloud, and a SAPUI5 voice/chat UI. University-validated estimate of $3.9M annual savings and 3,750 educator hours. 1st place overall, Best Pitch, Best Popular Support — the first time a Mexican team has won.",
     categories: ["Production", "NLP / LLMs"],
     metrics: [
       { value: "1st", label: "overall · Innoweeks 2026" },
       { value: "First", label: "Mexican team to win" },
-      { value: "$3.9M", label: "validated / year" },
-      { value: "518", label: "scholarships / year" },
+      { value: "$3.9M", label: "university-validated estimate / year" },
+      { value: "3,750", label: "educator hours" },
     ],
     stack: [
       "SAP BTP",
@@ -89,7 +89,7 @@ export const projects: Project[] = [
       "FastAPI",
       "TypeScript",
     ],
-    note: "Team of 14. Also Best Pitch and Best Popular Support. Impact figures validated by Tecmilenio.",
+    note: "14-person team. Also Best Pitch and Best Popular Support. University-validated estimate of $3.9M annual savings and 3,750 educator hours.",
     gallery: {
       kind: "board",
       shots: [
@@ -380,12 +380,12 @@ export const projects: Project[] = [
   {
     id: "rul",
     brief:
-      "XGBoost predicts remaining useful life on NASA C-MAPSS turbofan data, with SHAP attribution per sensor. A FastAPI service sits behind a Streamlit fleet dashboard, and a LangGraph agent layer answers diagnostics in plain English and writes the maintenance briefing as a PDF.",
+      "XGBoost predicts remaining useful life on NASA C-MAPSS turbofan data, with SHAP attribution per sensor. A FastAPI service sits behind a Streamlit fleet dashboard, and a four-stage LangGraph workflow writes the maintenance briefing as a PDF.",
     title: "Engines Health Monitor",
     hook: "Fleet remaining-useful-life you can query in English — and download as a briefing.",
     problem:
       "A remaining-useful-life number in a notebook does not help a maintenance planner. They need a fleet view, a reason the model fired, a conversation they can have without opening Python, and a PDF they can take to the hangar.",
-    body: "An end-to-end predictive-maintenance service on NASA's C-MAPSS turbofan degradation data. XGBoost estimates remaining useful life per engine; SHAP attributes the prediction back to individual sensors so a technician can see which reading moved. FastAPI serves inference; a Streamlit dashboard is the fleet surface. On top of that, a LangGraph multi-agent layer answers diagnostic questions in plain English and writes a ReportLab PDF maintenance briefing. The whole stack is deployed on Google Cloud Run, so the demo is the production shape, not a local screenshot. Test RMSE 16.74 cycles, MAE 12.33, R² 0.825.",
+    body: "An end-to-end predictive-maintenance service on NASA's C-MAPSS turbofan degradation data. XGBoost estimates remaining useful life per engine; SHAP attributes the prediction back to individual sensors so a technician can see which reading moved. FastAPI serves inference; a Streamlit dashboard is the fleet surface. On top of that, a four-stage LangGraph workflow answers diagnostic questions in plain English and writes a ReportLab PDF maintenance briefing. The API is deployed on Google Cloud Run. Test RMSE 16.74 cycles, MAE 12.33, R² 0.825.",
     categories: ["Predictive Maintenance", "Production", "NLP / LLMs"],
     metrics: [
       { value: "16.74", label: "test RMSE (cycles)" },
@@ -395,7 +395,6 @@ export const projects: Project[] = [
     ],
     stack: ["XGBoost", "SHAP", "FastAPI", "Streamlit", "LangGraph", "OpenAI", "MLflow", "Cloud Run"],
     repo: "https://github.com/DArmandoSalinas/predictive-maintenance-rul",
-    live: [{ label: "Live dashboard", url: "https://rul-dashboard-368785016309.us-central1.run.app" }],
     gallery: {
       kind: "video",
       src: "/work/engines-health-monitor.mp4",
@@ -407,15 +406,14 @@ export const projects: Project[] = [
   {
     id: "rag",
     title: "Personal Research Assistant",
-    hook: "Chat with your PDFs. Every answer shows the snippet it came from.",
+    hook: "Chat with your PDFs. Each answer shows the retrieved passages beside it.",
     problem:
-      "A language model will happily invent a citation. For a thesis, or any document you are accountable for, that is unusable. The requirement was simple: if the answer is not in the file, the system has to say so, and if it is, you have to see the passage.",
-    body: "A retrieval-augmented generation service: upload a PDF, chunk at 1000 tokens with 100-token overlap, embed with text-embedding-3-small, store in Chroma, retrieve through a MultiQueryRetriever, then answer with GPT-4o grounded only in those chunks — sources always visible. Built and tested against the HRV thesis itself, indexed to 149 segments covering features such as RMSSD and pNN50. FastAPI behind a Streamlit client, so the same pattern can sit in front of any document set, not only this one.",
+      "A language model can answer from memory instead of the document in front of you. The useful check is seeing the retrieved passages next to the answer.",
+    body: "A retrieval-augmented generation service: upload a PDF, chunk at 1000 characters with 100-character overlap, embed with text-embedding-3-small, store in Chroma, retrieve through multi-query retrieval, then answer with GPT-4o. Each answer shows the retrieved passages beside it. Built and tested against the HRV thesis itself, indexed to 149 segments covering features such as RMSSD and pNN50. FastAPI behind a Streamlit client, so the same pattern can sit in front of any document set, not only this one.",
     categories: ["NLP / LLMs", "Production"],
     metrics: [
       { value: "149", label: "indexed segments" },
-      { value: "1000/100", label: "chunk / overlap" },
-      { value: "100%", label: "answers cite source" },
+      { value: "1000/100", label: "character chunk / overlap" },
     ],
     stack: ["FastAPI", "LangChain", "ChromaDB", "GPT-4o", "text-embedding-3-small", "Streamlit", "PyPDF"],
     repo: "https://github.com/DArmandoSalinas/RAG",
@@ -464,17 +462,17 @@ export const projects: Project[] = [
     hook: "Leak-free clinical ML — and proof that a pooled AUC can lie.",
     problem:
       "UCI heart-disease data is four hospitals pooled as if they were one. Sentinel zeros in cholesterol and resting blood pressure look like measurements. A model that preprocesses outside the cross-validation loop will look excellent and fail the next clinic.",
-    body: "920 patients across four sites. Sentinel zeros in cholesterol and resting blood pressure are mapped to NaN, and the ColumnTransformer lives inside cross-validation so nothing leaks from the held-out fold. HistGradientBoosting is selected on recall then F1, explained with SHAP and LIME. Leave-One-Site-Out then exposes the transportability gap the pooled score hides: test ROC-AUC 0.90, recall 87.3%, F1 0.85 — LOSO mean AUC 0.79, worst site ≈ 0.70. Top drivers: asymptomatic chest pain, oldpeak, exercise-induced angina.",
+    body: "A leak-free classifier on 920 patients across four sites. Sentinel zeros in cholesterol and resting blood pressure are mapped to NaN, and the ColumnTransformer lives inside cross-validation so nothing leaks from the held-out fold. HistGradientBoosting is explained with SHAP and LIME. Held-out test results: 0.90 ROC-AUC, 87% recall, 0.85 F1. Leave-one-site-out mean AUC 0.79, worst site 0.70.",
     categories: ["Healthcare AI"],
     metrics: [
       { value: "0.90", label: "test ROC-AUC" },
-      { value: "87.3%", label: "recall" },
+      { value: "87%", label: "recall" },
       { value: "0.85", label: "F1" },
       { value: "0.79", label: "LOSO mean AUC" },
     ],
     stack: ["scikit-learn", "HistGradientBoosting", "SHAP", "LIME", "ColumnTransformer"],
     repo: "https://github.com/DArmandoSalinas/HeartDisease-Predictor",
-    note: "Educational. Not a validated clinical instrument. Worst-site AUC ≈ 0.70.",
+    note: "Educational. Not a validated clinical instrument. Leave-one-site-out worst site 0.70.",
     featured: true,
   },
   {
@@ -676,7 +674,7 @@ export const projects: Project[] = [
  * Spotlight rows at the top of Work, in reading order. Ordered by what a
  * hiring manager needs first, not by date.
  */
-export const SPOTLIGHT_IDS = ["innoweeks", "armatus", "coazon", "rul", "motor", "rag", "hrv"] as const;
+export const SPOTLIGHT_IDS = ["innoweeks", "armatus", "rul", "motor", "rag", "hrv"] as const;
 
 const byId = new Map(projects.map((p) => [p.id, p]));
 
