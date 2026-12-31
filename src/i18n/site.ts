@@ -12,7 +12,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
   en: {
     role: "Machine Learning & Artificial Intelligence Engineer",
     bio: [
-      "I build machine-learning systems end to end: the model, the API, the interface, and the cloud they run on.",
+      "I build AI systems end to end: LLMs, AI agents, and machine-learning models, plus the API, the interface, and the cloud they run on.",
       "I studied mechatronics at Tecnológico de Monterrey and an MSc in Artificial Intelligence with Distinction at Essex. I work on Generative AI at SAP — 1st place at Innoweeks 2026 — and I founded ARMATUS, a training coach on iOS.",
     ],
     workAuth: "Open to US and Canada roles — TN (USMCA) and CUSMA eligible",
@@ -31,7 +31,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
   es: {
     role: "Machine Learning & Artificial Intelligence Engineer",
     bio: [
-      "Construyo sistemas de machine learning de punta a punta: el modelo, la API, la interfaz y la nube donde corren.",
+      "Construyo sistemas de IA de punta a punta: LLMs, agentes de IA y modelos de machine learning, junto con la API, la interfaz y la nube donde corren.",
       "Estudié mecatrónica en el Tecnológico de Monterrey y un MSc in Artificial Intelligence with Distinction en Essex. Trabajo en IA generativa en SAP — 1.er lugar en Innoweeks 2026 — y fundé ARMATUS, un coach de entrenamiento en iOS.",
     ],
     workAuth: "Abierto a roles en EE. UU. y Canadá — elegible a TN (T-MEC) y CUSMA",
