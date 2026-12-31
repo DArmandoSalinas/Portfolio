@@ -45,8 +45,8 @@ export type Ui = {
   educationHeading: string;
   awardsHeading: string;
   spokenLanguages: string;
-  courseraTracks: string;
-  courseraBlurb: (skills: number, groups: number) => string;
+  courseworkSkills: string;
+  courseworkLead: string;
   onFile: (n: number) => string;
   allCerts: (n: number) => string;
   print: string;
@@ -102,8 +102,8 @@ export const ui: Record<Locale, Ui> = {
     hideDocs: "Hide documents",
     hidePhotos: "Hide photos",
     credentialOnFile: "Credential on file",
-    downloadCv: "Download CV",
-    cv: "CV",
+    downloadCv: "Download resume",
+    cv: "Resume",
     getInTouch: "Get in touch",
     seeWork: "See selected work",
     emailMe: "Email me",
@@ -124,15 +124,14 @@ export const ui: Record<Locale, Ui> = {
     educationHeading: "Education",
     awardsHeading: "Awards & Recognitions",
     spokenLanguages: "Spoken languages",
-    courseraTracks: "Coursera skill tracks",
-    courseraBlurb: (skills, groups) =>
-      `${skills} tracked skill areas in progress across ${groups} groups — progress areas Coursera records across courses and guided projects, not completed certifications.`,
+    courseworkSkills: "Skills from coursework",
+    courseworkLead: "Skills covered in completed coursework, grouped by area.",
     onFile: (n) => `${n} on file`,
     allCerts: (n) => `All ${n} certifications and awards`,
     print: "Print",
     resumeBanner: "ATS-formatted: single column, standard headings, no tables or graphics.",
     resumeTitle: "Resume",
-    resumeDescription: "Curriculum vitae for Diego Armando Salinas Lugo — Machine Learning & Artificial Intelligence Engineer.",
+    resumeDescription: "Resume for Diego Armando Salinas Lugo — AI/ML Engineer and Machine Learning & Artificial Intelligence Engineer.",
     resumeLocationLine:
       "Mexican citizen · Monterrey, Mexico · TN visa eligible (USMCA — US) & CUSMA eligible (Canada), no H-1B lottery · Open to relocation & remote",
     resumeSections: {
@@ -176,7 +175,7 @@ export const ui: Record<Locale, Ui> = {
     contact: {
       label: "Contact",
       title: "Get in touch",
-      lead: "Open to AI and ML engineering roles in Mexico and the United States, and to product or consulting work. TN visa eligible — happy to relocate or work remote.",
+      lead: "Open to AI/ML engineering roles in Mexico, the United States, and Canada. TN visa eligible (USMCA) and CUSMA eligible — happy to relocate or work remote.",
     },
     earlierTitle: "Engineering roots and smaller builds",
     filters: {
@@ -192,7 +191,7 @@ export const ui: Record<Locale, Ui> = {
     langLevel: { Native: "Native", Professional: "Professional", Basic: "Basic" },
     languageNames: { Spanish: "Spanish", English: "English", German: "German" },
     metadataDescription:
-      "Machine Learning & Artificial Intelligence Engineer. Builds LLM and agent systems for incident root-cause analysis at SAP. Founder & Developer of ARMATUS. MSc Artificial Intelligence with Distinction.",
+      "AI/ML Engineer and Machine Learning & Artificial Intelligence Engineer. Builds LLM and agent systems for incident root-cause analysis at SAP. Founder & Developer of ARMATUS. MSc Artificial Intelligence with Distinction.",
   },
   es: {
     skip: "Saltar al contenido",
@@ -238,9 +237,8 @@ export const ui: Record<Locale, Ui> = {
     educationHeading: "Educación",
     awardsHeading: "Premios y reconocimientos",
     spokenLanguages: "Idiomas",
-    courseraTracks: "Rutas de habilidad en Coursera",
-    courseraBlurb: (skills, groups) =>
-      `${skills} áreas de habilidad en progreso en ${groups} grupos — avances que Coursera registra en cursos y proyectos guiados, no certificaciones terminadas.`,
+    courseworkSkills: "Habilidades de cursos",
+    courseworkLead: "Habilidades cubiertas en cursos terminados, agrupadas por área.",
     onFile: (n) => `${n} en archivo`,
     allCerts: (n) => `Las ${n} certificaciones y distinciones`,
     print: "Imprimir",
@@ -291,7 +289,7 @@ export const ui: Record<Locale, Ui> = {
     contact: {
       label: "Contacto",
       title: "Hablemos",
-      lead: "Abierto a roles de ingeniería de IA y ML en México y Estados Unidos, y a trabajo de producto o consultoría. Elegible a visa TN — dispuesto a reubicarme o trabajar en remoto.",
+      lead: "Abierto a roles de ingeniería de IA/ML en México, Estados Unidos y Canadá. Elegible a visa TN (T-MEC) y CUSMA — dispuesto a reubicarme o trabajar en remoto.",
     },
     earlierTitle: "Raíces de ingeniería y proyectos menores",
     filters: {
@@ -307,7 +305,7 @@ export const ui: Record<Locale, Ui> = {
     langLevel: { Native: "Nativo", Professional: "Profesional", Basic: "Básico" },
     languageNames: { Spanish: "Español", English: "Inglés", German: "Alemán" },
     metadataDescription:
-      "Machine Learning & Artificial Intelligence Engineer. Construye sistemas de LLMs y agentes para el análisis de causa raíz de incidentes en SAP. Fundador y Desarrollador de ARMATUS. MSc Artificial Intelligence con Distinction.",
+      "AI/ML Engineer y Machine Learning & Artificial Intelligence Engineer. Construye sistemas de LLMs y agentes para el análisis de causa raíz de incidentes en SAP. Fundador y Desarrollador de ARMATUS. MSc Artificial Intelligence con Distinction.",
   },
 };
 

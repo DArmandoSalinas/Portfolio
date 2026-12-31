@@ -39,14 +39,14 @@ export function Hero({ locale }: { locale: Locale }) {
             {copy.bio[1]}
           </p>
           <div className="cal mt-8 flex flex-wrap items-center gap-3" style={d(260)}>
-            <a href="#contact" className="btn btn-primary">
-              {t.getInTouch} <ArrowRight />
+            <a href={`mailto:${site.email}`} className="btn btn-primary">
+              {t.emailMe} <ArrowRight />
             </a>
-            <a href="#work" className="btn btn-outline">
-              {t.seeWork}
-            </a>
-            <a href={site.cv} download className="text-[15px] font-medium text-signal hover:underline">
+            <a href={site.cv} download className="btn btn-outline">
               {t.downloadCv}
+            </a>
+            <a href="#work" className="text-[15px] font-medium text-signal hover:underline">
+              {t.seeWork}
             </a>
           </div>
         </div>

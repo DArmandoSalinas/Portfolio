@@ -24,7 +24,7 @@ export function LangSwitch({ className = "" }: { className?: string }) {
             hrefLang={code}
             lang={code}
             aria-current={active ? "page" : undefined}
-            className={`rounded-full px-2.5 py-1 text-[12px] font-semibold lowercase tracking-[0.04em] transition-colors ${
+            className={`inline-flex min-h-11 min-w-11 items-center justify-center rounded-full px-3 text-[12px] font-semibold lowercase tracking-[0.04em] transition-colors ${
               active ? "lang-on bg-signal" : "text-muted hover:text-ink"
             }`}
             onClick={(event) => {

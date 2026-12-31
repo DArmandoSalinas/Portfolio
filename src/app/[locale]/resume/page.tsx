@@ -19,6 +19,10 @@ export async function generateMetadata({
   return {
     title: t.resumeTitle,
     description: t.resumeDescription,
+    openGraph: {
+      title: t.resumeTitle,
+      description: t.resumeDescription,
+    },
     alternates: {
       canonical: localePath(raw, "/resume"),
       languages: {

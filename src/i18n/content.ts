@@ -6,7 +6,7 @@ import { earlierByLocale } from "./earlier";
 import { educationByLocale } from "./education";
 import { experienceByLocale } from "./experience";
 import { projectsEs } from "./projects-es";
-import { stackByLocale } from "./stack";
+import { courseworkByLocale, stackByLocale } from "./stack";
 import { siteCopy } from "./site";
 import { getUi } from "./ui";
 
@@ -64,6 +64,7 @@ export function getContent(locale: Locale) {
     certifications: certs,
     certCount,
     stack: stackByLocale[locale],
+    coursework: courseworkByLocale[locale],
   };
 }
 

@@ -12,7 +12,7 @@ export const site = {
     "MSc Artificial Intelligence with Distinction, University of Essex; B.Sc. Mechatronics Engineering, Tecnológico de Monterrey; 1st place at SAP Innoweeks 2026; Founder & Developer of ARMATUS, a production iOS AI training coach.",
   ],
   location: "Monterrey, MX",
-  workAuth: "Open to US roles and project work — TN visa eligible",
+  workAuth: "Open to US and Canada roles — TN (USMCA) and CUSMA eligible",
   email: "salinas.diegoarmando03@gmail.com",
   phone: "+52 81 1988 3223",
   phoneHref: "+528119883223",
@@ -39,7 +39,7 @@ export const site = {
     { label: "SAP Innoweeks", detail: "1st place overall · first Mexican team", meta: "2026" },
     { label: "ARMATUS", detail: "Founder · shipped on iOS", meta: "Current" },
     { label: "MSc Artificial Intelligence", detail: "University of Essex", meta: "Distinction" },
-    { label: "Monterrey, MX", detail: "Open to roles and project work", meta: "TN visa eligible" },
+    { label: "Monterrey, MX", detail: "Open to roles and project work", meta: "TN (USMCA) & CUSMA" },
   ],
 } as const;
 

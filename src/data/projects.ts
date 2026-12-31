@@ -497,7 +497,6 @@ export const projects: Project[] = [
     note: "First place at Tec Expo Ingenierías, the Tecnológico de Monterrey engineering project competition. Recognized by Rockwell Automation for contribution to an integration project using their technology (Nuevo León, Dec 2025).",
     gallery: {
       kind: "board",
-      youtube: "https://www.youtube.com/watch?v=-XtzsPBqdcY",
       caption: "Live motor health monitor — vibration, temperature, and the 0–100 score",
       shots: [
         {
