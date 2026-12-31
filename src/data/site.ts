@@ -8,8 +8,8 @@ export const site = {
    * Two beats: what ships, then the path that made it possible.
    */
   bio: [
-    "I build AI-powered incident root cause analysis platforms on SAP BTP for Problem Managers and internal SAP teams.",
-    "Multi-source data extraction, preprocessing, LLMs, and AI agents — with an MSc in Artificial Intelligence (Distinction, University of Essex), Mechatronics Engineering from Tecnológico de Monterrey, 1st place at SAP Innoweeks 2026, and ARMATUS, a production iOS AI training coach I founded.",
+    "I build LLM and agent systems for incident root-cause analysis at SAP.",
+    "MSc Artificial Intelligence with Distinction, University of Essex; B.Sc. Mechatronics Engineering, Tecnológico de Monterrey; 1st place at SAP Innoweeks 2026; Founder & Developer of ARMATUS, a production iOS AI training coach.",
   ],
   location: "Monterrey, MX",
   workAuth: "Open to US roles and project work — TN visa eligible",

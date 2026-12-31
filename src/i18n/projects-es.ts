@@ -12,18 +12,18 @@ export type ProjectOverlay = Partial<
 export const projectsEs: Record<string, ProjectOverlay> = {
   innoweeks: {
     brief:
-      "Sprint de cinco semanas de Innoweeks en Monterrey, contra cinco equipos de Brasil. Un flujo de IA nativo de BTP para Tecmilenio. Fui responsable de parte del núcleo de IA: el microservicio Gen AI, un servidor de herramientas MCP, GraphRAG en HANA Cloud y una interfaz de voz y chat estilo Joule en SAPUI5.",
+      "Sprint de cinco semanas de Innoweeks con un equipo de 14 personas. Diego co-construyó el núcleo de IA (microservicio de voz ElevenLabs, servidor de herramientas MCP, GraphRAG sobre SAP HANA Cloud, UI de voz/chat en SAPUI5). Estimación validada por la universidad: $3.9M de ahorro anual y 3,750 horas de educadores.",
     hook: "1.er lugar general. Primer equipo mexicano en ganar Innoweeks.",
     problem:
-      "Las aprobaciones de presupuesto de Tecmilenio vivían en un stack de 14 años, en 5+ plataformas desconectadas. Las solicitudes marcadas tardaban más de cinco días hábiles. La universidad cifró el arrastre en $3.9M al año, sostenido por la gente obligada a usarlo todos los días.",
-    body: "SAP Innoweeks 2026, 12.ª edición — un sprint de cinco semanas en Monterrey contra cinco equipos de Brasil. Catorce personas construyeron ReflexIA, un flujo de IA nativo de SAP BTP que reemplazó esa cadena de aprobación por un solo camino inteligente. Fui responsable de parte del núcleo de IA: el microservicio Gen AI desde cero (speech-to-text, TTS y voz a voz con ElevenLabs), un servidor Model Context Protocol que expone esas herramientas como acciones invocables por el agente, y GraphRAG sobre SAP HANA Cloud para que el modelo consultara políticas organizacionales y cadenas de aprobación en contexto. También construí la UI de voz y chat en SAPUI5 TypeScript, estilo Joule. Tecmilenio validó el impacto: $3.9M ahorrados al año, 3,750 horas devueltas a educadores, suficientes para financiar 518 becas estudiantiles al año. 1.er lugar general, Best Pitch, Best Popular Support — la primera vez que un equipo mexicano gana.",
+      "Tecmilenio necesitaba un flujo de aprobación de presupuesto más claro. Las solicitudes marcadas tardaban más de cinco días hábiles.",
+    body: "SAP Innoweeks 2026, 12.ª edición — un sprint de cinco semanas en Monterrey contra cinco equipos de Brasil. Diego co-construyó el núcleo de IA con un equipo de 14 personas: microservicio de voz ElevenLabs, servidor de herramientas MCP, GraphRAG sobre SAP HANA Cloud y UI de voz/chat en SAPUI5. Estimación validada por la universidad: $3.9M de ahorro anual y 3,750 horas de educadores. 1.er lugar general, Best Pitch, Best Popular Support — la primera vez que un equipo mexicano gana.",
     metrics: [
       { label: "general · Innoweeks 2026" },
       { label: "equipo mexicano en ganar" },
-      { label: "validado / año" },
-      { label: "becas / año" },
+      { label: "estimación validada por la universidad / año" },
+      { label: "horas de educadores" },
     ],
-    note: "Equipo de 14. También Best Pitch y Best Popular Support. Cifras de impacto validadas por Tecmilenio.",
+    note: "Equipo de 14. También Best Pitch y Best Popular Support. Estimación validada por la universidad: $3.9M de ahorro anual y 3,750 horas de educadores.",
     galleryShots: [
       {
         label: "El equipo",
@@ -124,30 +124,28 @@ export const projectsEs: Record<string, ProjectOverlay> = {
   },
   rul: {
     brief:
-      "XGBoost predice la vida útil restante sobre datos de turbofán NASA C-MAPSS, con atribución SHAP por sensor. Un servicio FastAPI está detrás de un dashboard de flota en Streamlit, y una capa de agentes LangGraph responde diagnósticos en lenguaje natural y escribe el briefing de mantenimiento en PDF.",
+      "XGBoost predice la vida útil restante sobre datos de turbofán NASA C-MAPSS, con atribución SHAP por sensor. Un servicio FastAPI está detrás de un dashboard de flota en Streamlit, y un flujo LangGraph de cuatro etapas escribe el briefing de mantenimiento en PDF.",
     hook: "Vida útil restante de flota que puedes consultar en inglés — y descargar como briefing.",
     problem:
       "Un número de remaining-useful-life en un notebook no le sirve a un planificador de mantenimiento. Necesitan vista de flota, la razón por la que disparó el modelo, una conversación sin abrir Python, y un PDF que puedan llevar al hangar.",
-    body: "Un servicio de mantenimiento predictivo de punta a punta sobre los datos de degradación de turbofán NASA C-MAPSS. XGBoost estima la vida útil restante por motor; SHAP atribuye la predicción a sensores individuales para que un técnico vea qué lectura se movió. FastAPI sirve inferencia; un dashboard Streamlit es la superficie de flota. Encima, una capa multi-agente LangGraph responde preguntas de diagnóstico en inglés y escribe un briefing de mantenimiento en PDF con ReportLab. Todo el stack corre en Google Cloud Run, así que el demo es la forma de producción, no un screenshot local. RMSE de test 16.74 ciclos, MAE 12.33, R² 0.825.",
+    body: "Un servicio de mantenimiento predictivo de punta a punta sobre los datos de degradación de turbofán NASA C-MAPSS. XGBoost estima la vida útil restante por motor; SHAP atribuye la predicción a sensores individuales para que un técnico vea qué lectura se movió. FastAPI sirve inferencia; un dashboard Streamlit es la superficie de flota. Encima, un flujo LangGraph de cuatro etapas responde preguntas de diagnóstico en inglés y escribe un briefing de mantenimiento en PDF con ReportLab. La API corre en Google Cloud Run. RMSE de test 16.74 ciclos, MAE 12.33, R² 0.825.",
     metrics: [
       { label: "RMSE de test (ciclos)" },
       { label: "MAE de test" },
       { label: "R² de test" },
       { label: "RMSE de validación" },
     ],
-    live: [{ label: "Tablero en vivo", url: "https://rul-dashboard-368785016309.us-central1.run.app" }],
     galleryCaption:
       "Recorrido del dashboard de flota — vida útil restante, SHAP y el agente de briefing",
   },
   rag: {
-    hook: "Habla con tus PDFs. Cada respuesta muestra el fragmento del que salió.",
+    hook: "Habla con tus PDFs. Cada respuesta muestra los pasajes recuperados a su lado.",
     problem:
-      "Un modelo de lenguaje inventa una cita con ganas. Para una tesis, o cualquier documento del que eres responsable, eso no sirve. El requisito era simple: si la respuesta no está en el archivo, el sistema tiene que decirlo, y si está, tienes que ver el pasaje.",
-    body: "Un servicio de generación aumentada por recuperación: sube un PDF, córtalo en chunks de 1000 tokens con overlap de 100, embede con text-embedding-3-small, guarda en Chroma, recupera con MultiQueryRetriever y responde con GPT-4o anclado solo a esos chunks — las fuentes siempre visibles. Construido y probado contra la propia tesis de HRV, indexada a 149 segmentos que cubren features como RMSSD y pNN50. FastAPI detrás de un cliente Streamlit, para que el mismo patrón se siente delante de cualquier conjunto de documentos, no solo este.",
+      "Un modelo de lenguaje puede responder de memoria en lugar del documento que tienes delante. La comprobación útil es ver los pasajes recuperados junto a la respuesta.",
+    body: "Un servicio de generación aumentada por recuperación: sube un PDF, córtalo en chunks de 1000 caracteres con overlap de 100 caracteres, embede con text-embedding-3-small, guarda en Chroma, recupera con multi-query retrieval y responde con GPT-4o. Cada respuesta muestra los pasajes recuperados a su lado. Construido y probado contra la propia tesis de HRV, indexada a 149 segmentos que cubren features como RMSSD y pNN50. FastAPI detrás de un cliente Streamlit, para que el mismo patrón se siente delante de cualquier conjunto de documentos, no solo este.",
     metrics: [
       { label: "segmentos indexados" },
-      { label: "chunk / overlap" },
-      { label: "respuestas citan fuente" },
+      { label: "chunk / overlap en caracteres" },
     ],
   },
   adhd: {
@@ -174,14 +172,14 @@ export const projectsEs: Record<string, ProjectOverlay> = {
     hook: "ML clínico sin fugas — y la prueba de que un AUC pooled puede mentir.",
     problem:
       "Los datos de UCI de enfermedad cardíaca son cuatro hospitales mezclados como si fueran uno. Ceros centinela en colesterol y presión en reposo parecen mediciones. Un modelo que preprocesa fuera del loop de validación cruzada se verá excelente y fallará en la siguiente clínica.",
-    body: "920 pacientes en cuatro sitios. Los ceros centinela de colesterol y presión en reposo se mapean a NaN, y el ColumnTransformer vive dentro de la validación cruzada para que nada se filtre del fold de hold-out. HistGradientBoosting se elige por recall y luego F1, explicado con SHAP y LIME. Leave-One-Site-Out expone la brecha de transportabilidad que el score pooled esconde: ROC-AUC de test 0.90, recall 87.3%, F1 0.85 — AUC medio LOSO 0.79, peor sitio ≈ 0.70. Drivers principales: dolor torácico asintomático, oldpeak, angina inducida por ejercicio.",
+    body: "Un clasificador sin fugas sobre 920 pacientes en cuatro sitios. Los ceros centinela de colesterol y presión en reposo se mapean a NaN, y el ColumnTransformer vive dentro de la validación cruzada para que nada se filtre del fold de hold-out. HistGradientBoosting se explica con SHAP y LIME. Resultados de test: ROC-AUC 0.90, recall 87%, F1 0.85. Leave-one-site-out: AUC medio 0.79, peor sitio 0.70.",
     metrics: [
       { label: "ROC-AUC de test" },
       { label: "recall" },
       { label: "F1" },
       { label: "AUC medio LOSO" },
     ],
-    note: "Educativo. No es un instrumento clínico validado. AUC del peor sitio ≈ 0.70.",
+    note: "Educativo. No es un instrumento clínico validado. Peor sitio en leave-one-site-out: 0.70.",
   },
   motor: {
     brief:

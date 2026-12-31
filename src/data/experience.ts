@@ -24,8 +24,8 @@ export const experience: Role[] = [
     points: [
       "I extract incident data from multiple enterprise sources and preprocess it with AI tools, LLMs, and AI agents on SAP Business AI, AI Core, AI Launchpad, and Generative AI Hub.",
       "The platforms give Problem Managers and internal SAP teams clear root-cause outputs and cut investigation and analysis time.",
-      "Supporting highlight: at SAP Innoweeks 2026 our 14-person team took 1st place overall, Best Pitch, and Best Popular Support — the first Mexican team to win. On ReflexIA I built the Gen AI microservice (speech-to-text, TTS, and voice-to-voice), an MCP tool server, GraphRAG on SAP HANA Cloud, and the Joule-style SAPUI5 TypeScript UI.",
-      "Tecmilenio validated replacing a 14-year-old, 5+ platform budget-approval stack: $3.9M saved annually, 3,750 hours returned to educators, enough to fund 518 student scholarships a year.",
+      "Supporting highlight: at SAP Innoweeks 2026 our 14-person team took 1st place overall, Best Pitch, and Best Popular Support — the first Mexican team to win. Diego co-built the ReflexIA AI core with that team: ElevenLabs voice microservice, MCP tool server, GraphRAG over SAP HANA Cloud, and SAPUI5 voice/chat UI.",
+      "University-validated estimate of $3.9M annual savings and 3,750 educator hours.",
     ],
     tags: ["Root Cause Analysis", "SAP BTP", "LLMs", "AI agents", "Generative AI Hub"],
   },
@@ -63,7 +63,7 @@ export const experience: Role[] = [
   },
   {
     num: "04",
-    title: "AI Student Researcher",
+    title: "Graduate Researcher (MSc thesis)",
     org: "University of Essex",
     period: "Nov 2024 — Sep 2025",
     location: "Colchester, UK",

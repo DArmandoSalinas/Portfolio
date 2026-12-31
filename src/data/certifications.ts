@@ -23,7 +23,7 @@ export const certifications: CertGroup[] = [
         issuer: "SAP Labs Latin America (Monterrey)",
         year: "Aug 2026",
         takeaway:
-          "1st Place in SAP Innoweeks 2026 with the SAP Labs Latin America (Monterrey) team. 12th edition — first Mexican team to win, competing against five teams from Brazil over a five-week sprint. The team also took Best Pitch and Best Popular Support. The winning work was ReflexIA, an SAP BTP-native AI workflow for Tecmilenio — I built part of the AI core (Gen AI microservice, MCP tools, GraphRAG on HANA Cloud, and the Joule-style SAPUI5 UI).",
+          "1st Place in SAP Innoweeks 2026 with the SAP Labs Latin America (Monterrey) team. 12th edition — first Mexican team to win, competing against five teams from Brazil over a five-week sprint. The team also took Best Pitch and Best Popular Support. The winning work was ReflexIA. Diego co-built the AI core with a 14-person team: ElevenLabs voice microservice, MCP tool server, GraphRAG over SAP HANA Cloud, and SAPUI5 voice/chat UI.",
         image: "/certs/innoweeks-awards.jpg",
         featured: true,
       },
@@ -201,21 +201,6 @@ export const certifications: CertGroup[] = [
         takeaway:
           "Online portion of nanoLab, a core initiative of the MIT–Tecnológico de Monterrey Program in Nanoscience and Nanotechnology (established 2014, hosted at MIT.nano). Coverage includes cleanroom process flow, micro- and nanofabrication techniques, device fabrication, and analysing fabrication data. The virtual class has reached more than a thousand Tec students; a smaller cohort continues to in-person workshops at MIT. This certificate is the online portion — process literacy, not a claim of having run tools in Cambridge.",
         image: "/certs/mit-nanolab.jpg",
-      },
-    ],
-  },
-  {
-    group: "Additional",
-    blurb: "Outside the engineering track, kept because it is part of how the work is done.",
-    items: [
-      {
-        id: "qpr",
-        title: "QPR Suicide Prevention Gatekeeper",
-        issuer: "Tecnológico de Monterrey · QPR Institute",
-        year: "Sep 2022",
-        takeaway:
-          "Question, Persuade, Refer — evidence-based gatekeeper training developed by Dr. Paul Quinnett and the QPR Institute, delivered at Tec de Monterrey. Analogous to CPR: recognize warning signs of a suicide crisis, ask directly, persuade the person to accept help, and refer them to care. Listed because several projects on this page touch health and because a professional who ships tools around people's bodies should be trained to notice distress, not only to model it.",
-        image: "/certs/qpr.jpg",
       },
     ],
   },

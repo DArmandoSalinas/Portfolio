@@ -11,7 +11,7 @@ export const certificationsEs: CertGroup[] = [
         issuer: "SAP Labs Latin America (Monterrey)",
         year: "ago 2026",
         takeaway:
-          "1.er lugar en SAP Innoweeks 2026 con el equipo de SAP Labs Latin America (Monterrey). 12.ª edición: primer equipo mexicano en ganar, contra cinco equipos de Brasil en un sprint de cinco semanas. El equipo también obtuvo Best Pitch y Best Popular Support. El trabajo ganador fue ReflexIA, un flujo de IA nativo de SAP BTP para Tecmilenio. Construí parte del núcleo de IA: el microservicio Gen AI, las herramientas MCP, GraphRAG en HANA Cloud y la UI en SAPUI5, estilo Joule.",
+          "1.er lugar en SAP Innoweeks 2026 con el equipo de SAP Labs Latin America (Monterrey). 12.ª edición: primer equipo mexicano en ganar, contra cinco equipos de Brasil en un sprint de cinco semanas. El equipo también obtuvo Best Pitch y Best Popular Support. El trabajo ganador fue ReflexIA. Diego co-construyó el núcleo de IA con un equipo de 14 personas: microservicio de voz ElevenLabs, servidor de herramientas MCP, GraphRAG sobre SAP HANA Cloud y UI de voz/chat en SAPUI5.",
         image: "/certs/innoweeks-awards.jpg",
         featured: true,
       },
@@ -189,21 +189,6 @@ export const certificationsEs: CertGroup[] = [
         takeaway:
           "Porción en línea de nanoLab, una iniciativa central del Programa MIT–Tecnológico de Monterrey en Nanociencia y Nanotecnología (establecido en 2014, con sede en MIT.nano). La cobertura incluye flujo de proceso de cuarto limpio, técnicas de micro- y nanofabricación, fabricación de dispositivos y análisis de datos de fabricación. La clase virtual ha llegado a más de mil estudiantes del Tec; una cohorte más pequeña continúa a talleres presenciales en MIT. Este certificado es la porción en línea — literacidad de proceso, no un reclamo de haber operado herramientas en Cambridge.",
         image: "/certs/mit-nanolab.jpg",
-      },
-    ],
-  },
-  {
-    group: "Adicional",
-    blurb: "Fuera del track de ingeniería, se conserva porque forma parte de cómo se hace el trabajo.",
-    items: [
-      {
-        id: "qpr",
-        title: "QPR Suicide Prevention Gatekeeper",
-        issuer: "Tecnológico de Monterrey · QPR Institute",
-        year: "sep 2022",
-        takeaway:
-          "Question, Persuade, Refer — entrenamiento de gatekeeper basado en evidencia desarrollado por el Dr. Paul Quinnett y el QPR Institute, impartido en el Tec de Monterrey. Análogo a RCP: reconocer signos de una crisis suicida, preguntar de forma directa, persuadir a la persona a aceptar ayuda y referirla a cuidado. Se lista porque varios proyectos de esta página tocan salud y porque un profesional que publica herramientas alrededor del cuerpo de las personas debería estar entrenado para notar el malestar, no solo para modelarlo.",
-        image: "/certs/qpr.jpg",
       },
     ],
   },

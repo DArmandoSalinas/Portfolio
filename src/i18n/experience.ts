@@ -14,8 +14,8 @@ const es: Role[] = [
     points: [
       "Extraigo datos de incidentes de varias fuentes empresariales y los preproceso con herramientas de IA, LLMs y agentes de IA sobre SAP Business AI, AI Core, AI Launchpad y Generative AI Hub.",
       "Las plataformas entregan la causa raíz a Problem Managers y a equipos internos de ingeniería y operaciones de SAP, y reducen el tiempo de investigación y análisis.",
-      "Además, en SAP Innoweeks 2026 nuestro equipo de 14 obtuvo el 1.er lugar general, Best Pitch y Best Popular Support: el primer equipo mexicano en ganar. En ReflexIA construí el microservicio de Gen AI (speech-to-text, TTS y voz a voz), un servidor de herramientas MCP, GraphRAG sobre SAP HANA Cloud y la UI en SAPUI5 TypeScript, estilo Joule.",
-      "Tecmilenio validó el reemplazo de un stack de aprobaciones de presupuesto de 14 años en 5+ plataformas: $3.9M ahorrados al año, 3,750 horas devueltas a educadores, suficientes para financiar 518 becas estudiantiles al año.",
+      "Además, en SAP Innoweeks 2026 nuestro equipo de 14 obtuvo el 1.er lugar general, Best Pitch y Best Popular Support: el primer equipo mexicano en ganar. Diego co-construyó el núcleo de IA de ReflexIA con ese equipo: microservicio de voz ElevenLabs, servidor de herramientas MCP, GraphRAG sobre SAP HANA Cloud y UI de voz/chat en SAPUI5.",
+      "Estimación validada por la universidad: $3.9M de ahorro anual y 3,750 horas de educadores.",
     ],
     tags: ["Análisis de causa raíz", "SAP BTP", "LLMs", "Agentes de IA", "Generative AI Hub"],
   },
@@ -53,7 +53,7 @@ const es: Role[] = [
   },
   {
     num: "04",
-    title: "Investigador estudiante de IA",
+    title: "Graduate Researcher (MSc thesis)",
     org: "University of Essex",
     period: "nov 2024 — sep 2025",
     location: "Colchester, Reino Unido",

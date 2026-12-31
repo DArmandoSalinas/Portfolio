@@ -156,7 +156,7 @@ export const ui: Record<Locale, Ui> = {
     work: {
       label: "Work",
       title: "Selected work",
-      lead: "Five systems that shipped. Metrics are test-set unless noted. Healthcare projects are research, not medical devices.",
+      lead: "Six selected systems and research projects. Metrics are test-set unless noted. Healthcare projects are research, not medical devices. COAZON is listed below and is still in development.",
     },
     experience: {
       label: "Experience",
@@ -192,7 +192,7 @@ export const ui: Record<Locale, Ui> = {
     langLevel: { Native: "Native", Professional: "Professional", Basic: "Basic" },
     languageNames: { Spanish: "Spanish", English: "English", German: "German" },
     metadataDescription:
-      "Machine Learning & Artificial Intelligence Engineer. Incident root cause analysis platforms on SAP BTP, founder of ARMATUS (shipped iOS), MSc Artificial Intelligence with Distinction. Multi-source data, LLMs, and AI agents for Problem Managers and internal SAP teams.",
+      "Machine Learning & Artificial Intelligence Engineer. Builds LLM and agent systems for incident root-cause analysis at SAP. Founder & Developer of ARMATUS. MSc Artificial Intelligence with Distinction.",
   },
   es: {
     skip: "Saltar al contenido",
@@ -271,7 +271,7 @@ export const ui: Record<Locale, Ui> = {
     work: {
       label: "Trabajo",
       title: "Trabajo seleccionado",
-      lead: "Cinco sistemas que salieron a producción. Las métricas son de test salvo que se indique. Los proyectos de salud son investigación, no dispositivos médicos.",
+      lead: "Seis sistemas y proyectos de investigación seleccionados. Las métricas son de test salvo que se indique. Los proyectos de salud son investigación, no dispositivos médicos. COAZON aparece más abajo y sigue en desarrollo.",
     },
     experience: {
       label: "Experiencia",
@@ -307,7 +307,7 @@ export const ui: Record<Locale, Ui> = {
     langLevel: { Native: "Nativo", Professional: "Profesional", Basic: "Básico" },
     languageNames: { Spanish: "Español", English: "Inglés", German: "Alemán" },
     metadataDescription:
-      "Machine Learning & Artificial Intelligence Engineer. Plataformas de análisis de causa raíz de incidentes sobre SAP BTP, fundador de ARMATUS (iOS en producción), MSc in Artificial Intelligence with Distinction. Datos de varias fuentes, LLMs y agentes de IA para Problem Managers y equipos internos de SAP.",
+      "Machine Learning & Artificial Intelligence Engineer. Construye sistemas de LLMs y agentes para el análisis de causa raíz de incidentes en SAP. Fundador y Desarrollador de ARMATUS. MSc Artificial Intelligence con Distinction.",
   },
 };
 
